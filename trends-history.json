@@ -1,0 +1,549 @@
+{
+  "days": [
+    {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "id": "movie-IT-6822007631-0",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Odissea",
+          "plat": "Netflix",
+          "time": "95m",
+          "score": 100
+        },
+        {
+          "id": "movie-IT-6793590242-1",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Spider-Man: Brand New Day",
+          "plat": "Disney+",
+          "time": "118m",
+          "score": 99
+        },
+        {
+          "id": "movie-IT-1725365997-2",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Dune - Parte Due",
+          "plat": "Prime Video",
+          "time": "135m",
+          "score": 98
+        },
+        {
+          "id": "movie-IT-6812461788-3",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Heart Of The Beast: Nel Profondo Selvaggio",
+          "plat": "Apple TV+",
+          "time": "95m",
+          "score": 98
+        },
+        {
+          "id": "movie-IT-6836601601-4",
+          "c": "IT",
+          "cat": "movie",
+          "title": "La vendetta perfetta - Bear Country",
+          "plat": "Netflix",
+          "time": "118m",
+          "score": 97
+        },
+        {
+          "id": "movie-IT-6820783850-5",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Clayface",
+          "plat": "Disney+",
+          "time": "135m",
+          "score": 96
+        },
+        {
+          "id": "movie-IT-6830210963-6",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Mutiny: Inverti la rotta",
+          "plat": "Prime Video",
+          "time": "95m",
+          "score": 95
+        },
+        {
+          "id": "movie-IT-6810276404-7",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Ragione e sentimento",
+          "plat": "Apple TV+",
+          "time": "118m",
+          "score": 94
+        },
+        {
+          "id": "movie-IT-6807575287-8",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Resident Evil (2026)",
+          "plat": "Netflix",
+          "time": "135m",
+          "score": 94
+        },
+        {
+          "id": "movie-IT-6823322910-9",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Masters of the Universe",
+          "plat": "Disney+",
+          "time": "95m",
+          "score": 93
+        },
+        {
+          "id": "movie-IT-931195266-10",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Mamma ho riperso l’aereo – Mi sono smarrito a New York",
+          "plat": "Prime Video",
+          "time": "118m",
+          "score": 92
+        },
+        {
+          "id": "movie-IT-6825806662-11",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Hokum",
+          "plat": "Apple TV+",
+          "time": "135m",
+          "score": 91
+        },
+        {
+          "id": "movie-IT-6817542115-12",
+          "c": "IT",
+          "cat": "movie",
+          "title": "The Social: Il prezzo della verità",
+          "plat": "Netflix",
+          "time": "95m",
+          "score": 90
+        },
+        {
+          "id": "movie-IT-1891848932-13",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Michael (2026)",
+          "plat": "Disney+",
+          "time": "118m",
+          "score": 90
+        },
+        {
+          "id": "movie-IT-6831484809-14",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Whalefall",
+          "plat": "Prime Video",
+          "time": "135m",
+          "score": 89
+        },
+        {
+          "id": "movie-IT-672761904-15",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Vacanze di Natale",
+          "plat": "Apple TV+",
+          "time": "95m",
+          "score": 88
+        },
+        {
+          "id": "movie-IT-409532566-16",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Mamma, ho perso l'aereo",
+          "plat": "Netflix",
+          "time": "118m",
+          "score": 87
+        },
+        {
+          "id": "movie-IT-6834472291-17",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Tony: Diario di un giovane cuoco",
+          "plat": "Disney+",
+          "time": "135m",
+          "score": 86
+        },
+        {
+          "id": "movie-IT-6817115489-18",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Mammina",
+          "plat": "Prime Video",
+          "time": "95m",
+          "score": 86
+        },
+        {
+          "id": "movie-IT-1534923435-19",
+          "c": "IT",
+          "cat": "movie",
+          "title": "The Family Man",
+          "plat": "Apple TV+",
+          "time": "118m",
+          "score": 85
+        },
+        {
+          "id": "movie-IT-1895899231-20",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Obsession",
+          "plat": "Netflix",
+          "time": "135m",
+          "score": 84
+        },
+        {
+          "id": "movie-IT-856341024-21",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Se mi lasci ti cancello",
+          "plat": "Disney+",
+          "time": "95m",
+          "score": 83
+        },
+        {
+          "id": "movie-IT-1585877256-22",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Dune",
+          "plat": "Prime Video",
+          "time": "118m",
+          "score": 82
+        },
+        {
+          "id": "movie-IT-1896826363-23",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Disclosure Day",
+          "plat": "Apple TV+",
+          "time": "135m",
+          "score": 82
+        },
+        {
+          "id": "movie-IT-1817050312-24",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Dragon Trainer",
+          "plat": "Netflix",
+          "time": "95m",
+          "score": 81
+        },
+        {
+          "id": "movie-IT-6808034868-25",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Verity",
+          "plat": "Disney+",
+          "time": "118m",
+          "score": 80
+        },
+        {
+          "id": "movie-IT-6788032834-26",
+          "c": "IT",
+          "cat": "movie",
+          "title": "PAW Patrol: Missione Dinosauri",
+          "plat": "Prime Video",
+          "time": "135m",
+          "score": 79
+        },
+        {
+          "id": "movie-IT-557147613-27",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Hunger Games",
+          "plat": "Apple TV+",
+          "time": "95m",
+          "score": 78
+        },
+        {
+          "id": "movie-IT-1837884534-28",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Trainspotting",
+          "plat": "Netflix",
+          "time": "118m",
+          "score": 78
+        },
+        {
+          "id": "movie-IT-1521612146-29",
+          "c": "IT",
+          "cat": "movie",
+          "title": "La vita di adele: Capitoli 1&2",
+          "plat": "Disney+",
+          "time": "135m",
+          "score": 77
+        },
+        {
+          "id": "movie-IT-1035079988-30",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Lo Hobbit: La Battaglia delle Cinque Armate (Extended Edition)",
+          "plat": "Prime Video",
+          "time": "95m",
+          "score": 76
+        },
+        {
+          "id": "movie-IT-535809175-31",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Fuga dal Natale",
+          "plat": "Apple TV+",
+          "time": "118m",
+          "score": 75
+        },
+        {
+          "id": "movie-IT-326568786-32",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Harry Potter e il Principe Mezzosangue",
+          "plat": "Netflix",
+          "time": "135m",
+          "score": 74
+        },
+        {
+          "id": "movie-IT-1521712400-33",
+          "c": "IT",
+          "cat": "movie",
+          "title": "The Box",
+          "plat": "Disney+",
+          "time": "95m",
+          "score": 74
+        },
+        {
+          "id": "movie-IT-532055046-34",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Jumanji",
+          "plat": "Prime Video",
+          "time": "118m",
+          "score": 73
+        },
+        {
+          "id": "movie-IT-633249674-35",
+          "c": "IT",
+          "cat": "movie",
+          "title": "The Chronicles of Riddick",
+          "plat": "Apple TV+",
+          "time": "135m",
+          "score": 72
+        },
+        {
+          "id": "movie-IT-6839986795-36",
+          "c": "IT",
+          "cat": "movie",
+          "title": "The plague",
+          "plat": "Netflix",
+          "time": "95m",
+          "score": 71
+        },
+        {
+          "id": "movie-IT-463211010-37",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Nightmare Before Christmas",
+          "plat": "Disney+",
+          "time": "118m",
+          "score": 70
+        },
+        {
+          "id": "movie-IT-829498098-38",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Hunger Games: La Ragazza di Fuoco",
+          "plat": "Prime Video",
+          "time": "135m",
+          "score": 70
+        },
+        {
+          "id": "movie-IT-947984177-39",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Hunger Games: Il canto della rivolta - Parte 1",
+          "plat": "Apple TV+",
+          "time": "95m",
+          "score": 69
+        },
+        {
+          "id": "movie-IT-399743343-40",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Romeo + Giulietta",
+          "plat": "Netflix",
+          "time": "118m",
+          "score": 68
+        },
+        {
+          "id": "movie-IT-1784359483-41",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Nosferatu",
+          "plat": "Disney+",
+          "time": "135m",
+          "score": 67
+        },
+        {
+          "id": "movie-IT-1668488807-42",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Orgoglio E Pregiudizio (2005)",
+          "plat": "Prime Video",
+          "time": "95m",
+          "score": 66
+        },
+        {
+          "id": "movie-IT-599494761-43",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Sister Act: Una svitata in abito da suora",
+          "plat": "Apple TV+",
+          "time": "118m",
+          "score": 66
+        },
+        {
+          "id": "movie-IT-1706286350-44",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Paw Patrol: Il Super Film",
+          "plat": "Netflix",
+          "time": "135m",
+          "score": 65
+        },
+        {
+          "id": "movie-IT-6796610396-45",
+          "c": "IT",
+          "cat": "movie",
+          "title": "One Night Only - Quando tutto è possibile",
+          "plat": "Disney+",
+          "time": "95m",
+          "score": 64
+        },
+        {
+          "id": "movie-IT-1521645111-46",
+          "c": "IT",
+          "cat": "movie",
+          "title": "In Time",
+          "plat": "Prime Video",
+          "time": "118m",
+          "score": 63
+        },
+        {
+          "id": "movie-IT-1521710575-47",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Hachiko - Il tuo migliore amico",
+          "plat": "Apple TV+",
+          "time": "135m",
+          "score": 62
+        },
+        {
+          "id": "movie-IT-1549046562-48",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Primo amore",
+          "plat": "Netflix",
+          "time": "95m",
+          "score": 62
+        },
+        {
+          "id": "movie-IT-632335047-49",
+          "c": "IT",
+          "cat": "movie",
+          "title": "Natale sul Nilo",
+          "plat": "Disney+",
+          "time": "118m",
+          "score": 61
+        },
+        {
+          "id": "movie-FR-6793590242-0",
+          "c": "FR",
+          "cat": "movie",
+          "title": "Spider-Man: Brand New Day",
+          "plat": "Netflix",
+          "time": "95m",
+          "score": 100
+        },
+        {
+          "id": "movie-FR-6788867495-1",
+          "c": "FR",
+          "cat": "movie",
+          "title": "Au bout de Oak Street",
+          "plat": "Disney+",
+          "time": "118m",
+          "score": 99
+        },
+        {
+          "id": "movie-FR-6822007631-2",
+          "c": "FR",
+          "cat": "movie",
+          "title": "L'Odyssée",
+          "plat": "Prime Video",
+          "time": "135m",
+          "score": 98
+        },
+        {
+          "id": "movie-FR-6792104756-3",
+          "c": "FR",
+          "cat": "movie",
+          "title": "Tombé du ciel (2026)",
+          "plat": "Apple TV+",
+          "time": "95m",
+          "score": 98
+        },
+        {
+          "id": "movie-FR-1725365997-4",
+          "c": "FR",
+          "cat": "movie",
+          "title": "Dune : Deuxième Partie",
+          "plat": "Netflix",
+          "time": "118m",
+          "score": 97
+        },
+        {
+          "id": "movie-FR-1585877256-5",
+          "c": "FR",
+          "cat": "movie",
+          "title": "Dune",
+          "plat": "Disney+",
+          "time": "135m",
+          "score": 96
+        },
+        {
+          "id": "movie-FR-6821121076-6",
+          "c": "FR",
+          "cat": "movie",
+          "title": "L'abandon",
+          "plat": "Prime Video",
+          "time": "95m",
+          "score": 95
+        },
+        {
+          "id": "movie-FR-6823322910-7",
+          "c": "FR",
+          "cat": "movie",
+          "title": "Les maîtres de l'univers",
+          "plat": "Apple TV+",
+          "time": "118m",
+          "score": 94
+        },
+        {
+          "id": "movie-FR-6823298448-8",
+          "c": "FR",
+          "cat": "movie",
+          "title": "De la Comédie-française",
+          "plat": "Netflix",
+          "time": "135m",
+          "score": 94
+        },
+        {
+          "id": "movie-FR-6782050151-9",
+          "c": "FR",
+          "cat": "movie",
+          "title": "La bataille de Gaulle - partie 2 : j'écris ton nom",
+          "plat": "Disney+",
+          "time": "95m",
+          "score": 93
+        }
+      ]
+    }
+  ]
+}
