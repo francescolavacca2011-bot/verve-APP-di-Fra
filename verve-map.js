@@ -1194,18 +1194,49 @@
     navigator.geolocation.getCurrentPosition(function (pos) {
       locating = false;
       stopLoading();
-      userLoc = { lat: pos.coords.latitude, lon: pos.coords.longitude };
-      userAccuracy = pos.coords.accuracy;
+      var newLat = pos.coords.latitude;
+      var newLon = pos.coords.longitude;
+      var newAcc = (typeof pos.coords.accuracy === "number") ? pos.coords.accuracy : 9999;
+      // Filtra letture GPS poco precise
+      if (newAcc > 200) {
+        geoFailed = true;
+        geoDenied = false;
+        var poorCbs = locatingCbs; locatingCbs = [];
+        poorCbs.forEach(function (fn) { try { fn(false); } catch (e) {} });
+        if (!opts.silent) toast(mt("gpsUnavailable"));
+        updateStatus();
+        return;
+      }
+      // Filtra letture ridondanti (micro-movimenti)
+      var prevLoc = userLoc;
+      var moved = !prevLoc || haversine(prevLoc, { lat: newLat, lon: newLon }) > 8;
+      var better = !userAccuracy || newAcc < (userAccuracy - 5);
+      if (!moved && !better) {
+        userAccuracy = Math.min(userAccuracy || newAcc, newAcc);
+        geoFailed = false;
+        geoDenied = false;
+        updateStatus();
+        var redCbs = locatingCbs; locatingCbs = [];
+        redCbs.forEach(function (fn) { try { fn(true); } catch (e) {} });
+        return;
+      }
+      userLoc = { lat: newLat, lon: newLon };
+      userAccuracy = newAcc;
       geoFailed = false;
       geoDenied = false;
       searchLoc = null;
       foodKey = "";
-      setUserMarker(userLoc.lat, userLoc.lon, pos.coords.accuracy);
+      // Aggiornamento posizione separato dal ridisegno pesante della mappa
+      setUserMarker(userLoc.lat, userLoc.lon, newAcc);
       updateStatus();
       if (map) {
-        if (opts.center !== false) map.setView([userLoc.lat, userLoc.lon], 14);
+        if (opts.center !== false) map.setView([userLoc.lat, userLoc.lon], 14, { animate: false });
         if (catFilter === "restaurant") queryFood(false);
-        updateMarkers();
+        // Ridisegno pesante differito per evitare scatti su micro-movimenti
+        (function () {
+          var _m = map;
+          setTimeout(function () { if (_m === map && map) updateMarkers(); }, 120);
+        })();
         var sugInp = $("mapCity");
         var sugBox = $("mapSuggest");
         if (sugInp && sugBox && !sugBox.hidden && (sugInp.value || "").trim()) renderSuggestions(sugInp.value);
@@ -1661,7 +1692,7 @@
   function onMapMove() {
     updateZoomClass();
     clearTimeout(moveTimer);
-    moveTimer = setTimeout(updateMarkers, 90);
+    moveTimer = setTimeout(updateMarkers, 150);
   }
 
   function bindUiOnce() {
