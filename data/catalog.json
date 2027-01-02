@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T04:53:34.360Z",
+  "updatedAt": "2027-01-02T04:24:51.765Z",
   "source": {
     "movies": "tmdb",
     "series": "tmdb",
@@ -24,7 +24,7 @@
       "id": "tmdb-movie-IT-1437981",
       "c": "IT",
       "cat": "movie",
-      "title": "Coward",
+      "title": "Les braves",
       "plat": "Al cinema",
       "time": "",
       "score": 100,
@@ -175,6 +175,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/aKhltmXREZvSSAiiErKWlGowZYD.jpg"
     },
     {
+      "id": "tmdb-movie-IT-1545621",
+      "c": "IT",
+      "cat": "movie",
+      "title": "Detective Conan: L'angelo ribelle dell'autostrada",
+      "plat": "Al cinema",
+      "time": "",
+      "score": 97,
+      "releaseDate": "2026-12-07",
+      "status": "now_playing",
+      "source": "tmdb",
+      "overview": "Quando si verifica una serie di incidenti stradali mortali, le indagini di Conan Edogawa suggeriscono che non si tratti di semplici fatalità, bensì di un piano orchestrato. Man mano che svela una cospirazione che coinvolge identità celate e tecnologie avanzate, il caso si trasforma in una frenetica corsa contro il tempo: Conan deve fermare una mente criminale calcolatrice prima che altre vite vadano perdute.",
+      "poster": "https://image.tmdb.org/t/p/w342/qMzhkivbO2zgUohZCBDND7vrCHP.jpg"
+    },
+    {
       "id": "tmdb-movie-IT-1408208",
       "c": "IT",
       "cat": "movie",
@@ -189,18 +203,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/7IkfaPA5v3PmACvfebQkpubHOy1.jpg"
     },
     {
-      "id": "tmdb-movie-IT-1581932",
+      "id": "tmdb-movie-IT-989246",
       "c": "IT",
       "cat": "movie",
-      "title": "Il primo giorno di vita di Leonardo Revelli, figlio unico",
+      "title": "Il canto segreto",
       "plat": "In uscita",
       "time": "",
       "score": 97,
-      "releaseDate": "2027-01-14",
+      "releaseDate": "2027-01-20",
       "status": "upcoming",
       "source": "tmdb",
-      "overview": "Leonardo Revelli ha tutto per essere felice: il primo film che ha scritto in uscita al cinema, l’amore di una ragazza francese che lui ricambia con trasporto, due genitori che fin da bambino lo hanno sempre fatto sentire speciale. Talmente speciale che Leonardo ha finito per crederci, figlio unico in entrambe le accezioni. Giovanni e Laura, affermati psicanalisti di Torino, hanno costruito intorno a lui un nucleo familiare tenuto insieme da una mitologia ben precisa: ogni forma di mediocrità non è contemplata e il dolore è bandito. Quando Laura viene colpita da una grave malattia, il marito cade in uno sconforto che lo rende irriconoscibile e senza freni inibitori si rivela per quello che è: un disadattato nella vita pratica e emotiva. Leonardo allora si ritrova improvvisamente senza certezze né punti di riferimento, in una relazione a due con suo padre che a specchio gli mostra di essere uno come tanti.",
-      "poster": "https://image.tmdb.org/t/p/w342/kKVANCATSh6qpBzogETebP3HRcD.jpg"
+      "overview": "Quando la piccola Lucie arriva in campagna per le vacanze, non ha idea delle avventure che l’aspettano. Sua madre, Caroline, sta conducendo uno scavo archeologico nella regione con il suo collega Pierrot. Bectoile è anche la città in cui Caroline è cresciuta e il luogo di un segreto di famiglia… che Lucie sta per svelare! Con l’aiuto del suo nuovo amico Yann e di una coppia molto speciale di uccelli canterini, Lucie è determinata a scavare nella storia della sua famiglia.",
+      "poster": "https://image.tmdb.org/t/p/w342/cHfWWEJH53YV8IvCQZR6kdochTL.jpg"
     },
     {
       "id": "tmdb-movie-IT-687163",
@@ -245,20 +259,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg"
     },
     {
-      "id": "tmdb-movie-IT-1084409",
-      "c": "IT",
-      "cat": "movie",
-      "title": "Un talento per il crimine",
-      "plat": "Al cinema",
-      "time": "",
-      "score": 97,
-      "releaseDate": "2026-12-17",
-      "status": "now_playing",
-      "source": "tmdb",
-      "overview": "Un ambizioso giovane agente letterario di New York viene inviato in Svizzera per convincere la famosa scrittrice Patricia Highsmith a scrivere un ultimo capitolo dell'antologia di Ripley",
-      "poster": "https://image.tmdb.org/t/p/w342/e2dtIRSnCn192o6NwiJuEvs3EwP.jpg"
-    },
-    {
       "id": "tmdb-movie-IT-1421903",
       "c": "IT",
       "cat": "movie",
@@ -285,20 +285,6 @@
       "source": "tmdb",
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg"
-    },
-    {
-      "id": "tmdb-movie-IT-1545621",
-      "c": "IT",
-      "cat": "movie",
-      "title": "Detective Conan: L'angelo ribelle dell'autostrada",
-      "plat": "Al cinema",
-      "time": "",
-      "score": 96,
-      "releaseDate": "2026-12-07",
-      "status": "now_playing",
-      "source": "tmdb",
-      "overview": "Quando si verifica una serie di incidenti stradali mortali, le indagini di Conan Edogawa suggeriscono che non si tratti di semplici fatalità, bensì di un piano orchestrato. Man mano che svela una cospirazione che coinvolge identità celate e tecnologie avanzate, il caso si trasforma in una frenetica corsa contro il tempo: Conan deve fermare una mente criminale calcolatrice prima che altre vite vadano perdute.",
-      "poster": "https://image.tmdb.org/t/p/w342/qMzhkivbO2zgUohZCBDND7vrCHP.jpg"
     },
     {
       "id": "tmdb-movie-IT-438631",
@@ -343,18 +329,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/4PBGbvbZKYBuTv5segH7i96sl9X.jpg"
     },
     {
-      "id": "tmdb-movie-IT-989246",
+      "id": "tmdb-movie-IT-1581932",
       "c": "IT",
       "cat": "movie",
-      "title": "Il canto segreto",
+      "title": "Il primo giorno di vita di Leonardo Revelli, figlio unico",
       "plat": "In uscita",
       "time": "",
       "score": 96,
-      "releaseDate": "2027-01-20",
+      "releaseDate": "2027-01-14",
       "status": "upcoming",
       "source": "tmdb",
-      "overview": "Quando la piccola Lucie arriva in campagna per le vacanze, non ha idea delle avventure che l’aspettano. Sua madre, Caroline, sta conducendo uno scavo archeologico nella regione con il suo collega Pierrot. Bectoile è anche la città in cui Caroline è cresciuta e il luogo di un segreto di famiglia… che Lucie sta per svelare! Con l’aiuto del suo nuovo amico Yann e di una coppia molto speciale di uccelli canterini, Lucie è determinata a scavare nella storia della sua famiglia.",
-      "poster": "https://image.tmdb.org/t/p/w342/cHfWWEJH53YV8IvCQZR6kdochTL.jpg"
+      "overview": "Leonardo Revelli ha tutto per essere felice: il primo film che ha scritto in uscita al cinema, l’amore di una ragazza francese che lui ricambia con trasporto, due genitori che fin da bambino lo hanno sempre fatto sentire speciale. Talmente speciale che Leonardo ha finito per crederci, figlio unico in entrambe le accezioni. Giovanni e Laura, affermati psicanalisti di Torino, hanno costruito intorno a lui un nucleo familiare tenuto insieme da una mitologia ben precisa: ogni forma di mediocrità non è contemplata e il dolore è bandito. Quando Laura viene colpita da una grave malattia, il marito cade in uno sconforto che lo rende irriconoscibile e senza freni inibitori si rivela per quello che è: un disadattato nella vita pratica e emotiva. Leonardo allora si ritrova improvvisamente senza certezze né punti di riferimento, in una relazione a due con suo padre che a specchio gli mostra di essere uno come tanti.",
+      "poster": "https://image.tmdb.org/t/p/w342/kKVANCATSh6qpBzogETebP3HRcD.jpg"
     },
     {
       "id": "tmdb-movie-IT-621304",
@@ -411,6 +397,20 @@
       "source": "tmdb",
       "overview": "Nella retrofuturistica città di Metropia, l'investigatore privato Raymond Gunn è trascinato in un caso che coinvolge alieni, omicidi e una star multimediale di nome Venus Nova.",
       "poster": "https://image.tmdb.org/t/p/w342/ykRu6dOIVxJSfKqsHOG0ongVedI.jpg"
+    },
+    {
+      "id": "tmdb-movie-IT-1084409",
+      "c": "IT",
+      "cat": "movie",
+      "title": "Un talento per il crimine",
+      "plat": "Al cinema",
+      "time": "",
+      "score": 96,
+      "releaseDate": "2026-12-17",
+      "status": "now_playing",
+      "source": "tmdb",
+      "overview": "Un ambizioso giovane agente letterario di New York viene inviato in Svizzera per convincere la famosa scrittrice Patricia Highsmith a scrivere un ultimo capitolo dell'antologia di Ripley",
+      "poster": "https://image.tmdb.org/t/p/w342/e2dtIRSnCn192o6NwiJuEvs3EwP.jpg"
     },
     {
       "id": "tmdb-movie-IT-1698024",
@@ -483,18 +483,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/aQdJ8Q4CEUq55DTcBjItOyqMhTd.jpg"
     },
     {
-      "id": "tmdb-movie-IT-822653",
+      "id": "tmdb-movie-IT-1718286",
       "c": "IT",
       "cat": "movie",
-      "title": "Puella Magi Madoka Magica the Movie - Il risveglio di Walpurgis",
-      "plat": "Al cinema",
+      "title": "Pleura",
+      "plat": "In uscita",
       "time": "",
       "score": 95,
-      "releaseDate": "2026-12-10",
-      "status": "now_playing",
+      "releaseDate": "2027-01-16",
+      "status": "upcoming",
       "source": "tmdb",
-      "overview": "Ultimamente, una certa voce ha iniziato a circolare — sussurrata piano tra le ragazze di Mitakihara. Il “Telefono Lucertola” esaudisce i desideri — in cambio si deve combattere le maledizioni che affliggono questo mondo. Nel frattempo, una serie di anomalie aveva iniziato a manifestarsi: una “ragazza senza Soul Gem” stava dando la caccia ai Wraith. Homura osservava la scena con serena compostezza; regnando come un Demone di questo mondo, deteneva il dominio assoluto su ogni cosa. — O almeno, così avrebbe dovuto essere…",
-      "poster": "https://image.tmdb.org/t/p/w342/fvlFTJlLT6kGbl5bGSbNYRA2iYu.jpg"
+      "overview": "In una casa immersa nel buio, un giovane uomo fatica a respirare. Guidato da un respiro lontano e più potente del suo, attraversa corridoi che si deformano e superfici che pulsano, fino a raggiungere una stanza in cui scopre un’enorme presenza che respira al suo posto. Nel tentativo disperato di salvarsi, decide di connettersi a quell’organismo, trasformando la ricerca di ossigeno in un gesto estremo dalle conseguenze nefaste.",
+      "poster": "https://image.tmdb.org/t/p/w342/nrRQxUitphhoDHZZXCr2qb7iMpF.jpg"
     },
     {
       "id": "tmdb-movie-IT-1520592",
@@ -553,18 +553,32 @@
       "poster": "https://image.tmdb.org/t/p/w342/ekWQkK9aI41TUBX4nrmKUyfW5ly.jpg"
     },
     {
-      "id": "tmdb-movie-IT-1882441",
+      "id": "tmdb-movie-IT-25538",
       "c": "IT",
       "cat": "movie",
-      "title": "Vietato ai minorati",
-      "plat": "In uscita",
+      "title": "Yi yi - E uno... e due!",
+      "plat": "Al cinema",
       "time": "",
       "score": 95,
-      "releaseDate": "2027-01-06",
-      "status": "upcoming",
+      "releaseDate": "2026-12-16",
+      "status": "now_playing",
       "source": "tmdb",
-      "overview": "Il film segna il ritorno al cinema di Duro con uno stile provocatorio e fuori dagli schemi, affrontando con ironia dissacrante i temi legati alla paternità e al mondo della sindrome di Down.",
-      "poster": "https://image.tmdb.org/t/p/w342/6AUPTAtrUXATdcfSaHc0NRsQJoO.jpg"
+      "overview": "Nj Jian e sua moglie Min-Min formano, con i loro due bambini, una famiglia di classe media di Taipei, dove vivono insieme alla madre di Min-Min. NJ, a causa di contrasti con la direzione della sua azienda di informatica, sta ipotizzando di associarsi con Ota, un innovatore nel campo della progettazione di giochi. Il giorno delle nozze della sorella di Min-Min, però una serie di imprevisti vanno a sconvolgere la vita della famiglia di NJ.",
+      "poster": "https://image.tmdb.org/t/p/w342/lRgJUUVidN60j2bbd3uq8WFACv9.jpg"
+    },
+    {
+      "id": "tmdb-movie-IT-1084728",
+      "c": "IT",
+      "cat": "movie",
+      "title": "Asterix e il Regno di Nubia",
+      "plat": "Al cinema",
+      "time": "",
+      "score": 94,
+      "releaseDate": "2027-01-06",
+      "status": "now_playing",
+      "source": "tmdb",
+      "overview": "Quando un elisir di giovinezza finisce nella pozione magica, nel mitico villaggio dei Galli tornano tutti improvvisamente bambini, perfino Asterix! Rimasto il solo adulto oltre al saggio Panoramix, Obelix parte insieme ad Asterix per il lontano e misterioso Regno di Nubia alla ricerca dei semi di baobab, l’unico antidoto capace di riportare il villaggio alla normalità. Ma con l’insperabile amico che alle zuffe con i romani preferisce ormai l’ora della nanna, Obelix scoprirà che avere a che fare con un bambino può essere più difficile che affrontare un’intera legione di Romani.",
+      "poster": "https://image.tmdb.org/t/p/w342/wYlslVIdHrXV83GXxYSUAGGbrw7.jpg"
     },
     {
       "id": "tmdb-movie-IT-1473784",
@@ -581,32 +595,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/jsNJOwdR0JtMUxRqvewl3m3OtLm.jpg"
     },
     {
-      "id": "tmdb-movie-IT-1287520",
+      "id": "tmdb-movie-IT-822653",
       "c": "IT",
       "cat": "movie",
-      "title": "Novembre 1963 - L’assassinio di J.F. Kennedy",
+      "title": "Puella Magi Madoka Magica the Movie - Il risveglio di Walpurgis",
       "plat": "Al cinema",
       "time": "",
       "score": 94,
-      "releaseDate": "2026-12-03",
+      "releaseDate": "2026-12-10",
       "status": "now_playing",
       "source": "tmdb",
-      "overview": "Il film narra le 48 ore successive all'assassinio del presidente John F. Kennedy, l'ipotetico coinvolgimento di Sam Giancana e della \"Chicago Outfit\", e una presunta promessa non mantenuta dopo che la mafia aveva contribuito all'elezione di Kennedy.",
-      "poster": "https://image.tmdb.org/t/p/w342/2ijWA6uoodXUme0SdpVVU0xJoUz.jpg"
-    },
-    {
-      "id": "tmdb-movie-IT-1718286",
-      "c": "IT",
-      "cat": "movie",
-      "title": "Pleura",
-      "plat": "In uscita",
-      "time": "",
-      "score": 94,
-      "releaseDate": "2027-01-16",
-      "status": "upcoming",
-      "source": "tmdb",
-      "overview": "In una casa immersa nel buio, un giovane uomo fatica a respirare. Guidato da un respiro lontano e più potente del suo, attraversa corridoi che si deformano e superfici che pulsano, fino a raggiungere una stanza in cui scopre un’enorme presenza che respira al suo posto. Nel tentativo disperato di salvarsi, decide di connettersi a quell’organismo, trasformando la ricerca di ossigeno in un gesto estremo dalle conseguenze nefaste.",
-      "poster": "https://image.tmdb.org/t/p/w342/nrRQxUitphhoDHZZXCr2qb7iMpF.jpg"
+      "overview": "Ultimamente, una certa voce ha iniziato a circolare — sussurrata piano tra le ragazze di Mitakihara. Il “Telefono Lucertola” esaudisce i desideri — in cambio si deve combattere le maledizioni che affliggono questo mondo. Nel frattempo, una serie di anomalie aveva iniziato a manifestarsi: una “ragazza senza Soul Gem” stava dando la caccia ai Wraith. Homura osservava la scena con serena compostezza; regnando come un Demone di questo mondo, deteneva il dominio assoluto su ogni cosa. — O almeno, così avrebbe dovuto essere…",
+      "poster": "https://image.tmdb.org/t/p/w342/fvlFTJlLT6kGbl5bGSbNYRA2iYu.jpg"
     },
     {
       "id": "tmdb-movie-IT-1286656",
@@ -623,18 +623,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/vNWV3Oanv7m44d6WDwGxC0JvY7v.jpg"
     },
     {
-      "id": "tmdb-movie-IT-25538",
+      "id": "tmdb-movie-IT-1882441",
       "c": "IT",
       "cat": "movie",
-      "title": "Yi yi - E uno... e due!",
-      "plat": "Al cinema",
+      "title": "Vietato ai minorati",
+      "plat": "In uscita",
       "time": "",
       "score": 94,
-      "releaseDate": "2026-12-16",
-      "status": "now_playing",
+      "releaseDate": "2027-01-06",
+      "status": "upcoming",
       "source": "tmdb",
-      "overview": "Nj Jian e sua moglie Min-Min formano, con i loro due bambini, una famiglia di classe media di Taipei, dove vivono insieme alla madre di Min-Min. NJ, a causa di contrasti con la direzione della sua azienda di informatica, sta ipotizzando di associarsi con Ota, un innovatore nel campo della progettazione di giochi. Il giorno delle nozze della sorella di Min-Min, però una serie di imprevisti vanno a sconvolgere la vita della famiglia di NJ.",
-      "poster": "https://image.tmdb.org/t/p/w342/lRgJUUVidN60j2bbd3uq8WFACv9.jpg"
+      "overview": "Il film segna il ritorno al cinema di Duro con uno stile provocatorio e fuori dagli schemi, affrontando con ironia dissacrante i temi legati alla paternità e al mondo della sindrome di Down.",
+      "poster": "https://image.tmdb.org/t/p/w342/6AUPTAtrUXATdcfSaHc0NRsQJoO.jpg"
     },
     {
       "id": "tmdb-movie-IT-1765072",
@@ -651,32 +651,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/lX8xPx054bii3UFju5W8SExD7ie.jpg"
     },
     {
-      "id": "tmdb-movie-IT-1084728",
+      "id": "tmdb-movie-IT-1287520",
       "c": "IT",
       "cat": "movie",
-      "title": "Asterix e il Regno di Nubia",
-      "plat": "Al cinema",
-      "time": "",
-      "score": 93,
-      "releaseDate": "2027-01-06",
-      "status": "now_playing",
-      "source": "tmdb",
-      "overview": "Quando un elisir di giovinezza finisce nella pozione magica, nel mitico villaggio dei Galli tornano tutti improvvisamente bambini, perfino Asterix! Rimasto il solo adulto oltre al saggio Panoramix, Obelix parte insieme ad Asterix per il lontano e misterioso Regno di Nubia alla ricerca dei semi di baobab, l’unico antidoto capace di riportare il villaggio alla normalità. Ma con l’insperabile amico che alle zuffe con i romani preferisce ormai l’ora della nanna, Obelix scoprirà che avere a che fare con un bambino può essere più difficile che affrontare un’intera legione di Romani.",
-      "poster": "https://image.tmdb.org/t/p/w342/wYlslVIdHrXV83GXxYSUAGGbrw7.jpg"
-    },
-    {
-      "id": "tmdb-movie-IT-1585239",
-      "c": "IT",
-      "cat": "movie",
-      "title": "Club Kid",
+      "title": "Novembre 1963 - L’assassinio di J.F. Kennedy",
       "plat": "Al cinema",
       "time": "",
       "score": 93,
       "releaseDate": "2026-12-03",
       "status": "now_playing",
       "source": "tmdb",
-      "overview": "Festaiolo così incallito da trasformare la sua passione in un lavoro come organizzatore di party esclusivi, Peter passa la sua vita muovendosi tra gli angoli più cool della scena gay di New York, in una serata dopo l'altra sempre attraversate da copiose dosi di musica, sesso e stupefacenti. Un giorno però riceve la visita di una donna che vuole affidargli un bambino sui dieci anni, Arlo, a suo dire figlio di Peter. L'uomo è doppiamente incredulo, non solo per la notizia improvvisa ma perché convinto di non essere mai stato con una donna. Per non abbandonare il piccolo Arlo, Peter si mette però di impegno in questa nuova veste genitoriale, cercando di conciliare uno stile di vita edonistico e dissoluto con una responsabilità che non aveva mai avuto.",
-      "poster": "https://image.tmdb.org/t/p/w342/vsO8WCvIbuurrhGJyNQ7VApArOz.jpg"
+      "overview": "Il film narra le 48 ore successive all'assassinio del presidente John F. Kennedy, l'ipotetico coinvolgimento di Sam Giancana e della \"Chicago Outfit\", e una presunta promessa non mantenuta dopo che la mafia aveva contribuito all'elezione di Kennedy.",
+      "poster": "https://image.tmdb.org/t/p/w342/2ijWA6uoodXUme0SdpVVU0xJoUz.jpg"
     },
     {
       "id": "tmdb-movie-IT-1885950",
@@ -693,32 +679,32 @@
       "poster": "https://image.tmdb.org/t/p/w342/wXqOLrBCimwIBzFsxkgSr7RGnz2.jpg"
     },
     {
-      "id": "tmdb-movie-IT-1816471",
+      "id": "tmdb-movie-IT-1300926",
       "c": "IT",
       "cat": "movie",
-      "title": "'O sang - Il miracolo di San Gennaro",
-      "plat": "In uscita",
+      "title": "Angry Birds 3 - Terremoto in famiglia",
+      "plat": "Al cinema",
       "time": "",
       "score": 92,
-      "releaseDate": "2027-01-25",
-      "status": "upcoming",
+      "releaseDate": "2027-01-01",
+      "status": "now_playing",
       "source": "tmdb",
-      "overview": "Un viaggio nel cuore di Napoli alla scoperta del legame tra San Gennaro e la sua comunità. Attraverso le storie di abitanti, devoti e custodi della tradizione, il documentario esplora il mistero dell’ampolla e il rito della liquefazione del sangue, intrecciando fede, identità popolare e vita quotidiana. Tra la Real Cappella e i quartieri della città, fino alla Solfatara, emerge un racconto corale di attesa, incertezza e appartenenza.",
-      "poster": "https://image.tmdb.org/t/p/w342/mJRWVaOm6wy3Oy7JhJEBKFjqp4j.jpg"
+      "overview": "Red affronta la sua sfida più grande: sopravvivere alla paternità… salvando al contempo il mondo.",
+      "poster": "https://image.tmdb.org/t/p/w342/qGJ3SUy7XYrgidCrfTCttbMlPn6.jpg"
     },
     {
-      "id": "tmdb-series-IT-72974",
+      "id": "tmdb-movie-IT-1493004",
       "c": "IT",
-      "cat": "series",
-      "title": "ダウンタウンのガキの使いやあらへんで！",
-      "plat": "Streaming",
+      "cat": "movie",
+      "title": "Bentornati al Sud",
+      "plat": "Al cinema",
       "time": "",
-      "score": 99,
-      "releaseDate": "1989-10-03",
-      "status": "popular",
+      "score": 92,
+      "releaseDate": "2026-12-25",
+      "status": "now_playing",
       "source": "tmdb",
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w342/59IPwylg1xLeYigjH9bDauN7MCq.jpg"
+      "overview": "Alberto Colombo (Claudio Bisio), ora in pensione, torna a Castellabate per aiutare l'amico Mattia Volpe (Alessandro Siani) ad aprire un B&B in un vecchio edificio storico, sfidando un gruppo di agguerriti investitori svedesi.",
+      "poster": "https://image.tmdb.org/t/p/w342/ke6Hc1yMzZ45P8mZ73DmatJGJpY.jpg"
     },
     {
       "id": "tmdb-series-IT-337372",
@@ -735,18 +721,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg"
     },
     {
-      "id": "tmdb-series-IT-65733",
+      "id": "tmdb-series-IT-338938",
       "c": "IT",
       "cat": "series",
-      "title": "Doraemon",
+      "title": "后会友期",
       "plat": "Streaming",
       "time": "",
-      "score": 97,
-      "releaseDate": "2005-04-22",
+      "score": 98,
+      "releaseDate": "2026-10-22",
       "status": "on_the_air",
       "source": "tmdb",
-      "overview": "Nobita Nobi è un bambino pigro e sfortunato, continuamente tormentato dai bulli Gian e Suneo. Per evitare che il suo misero futuro rovini le generazioni successive, dal XXII secolo giunge in suo aiuto Doraemon, un gatto robotico privo di orecchie. Grazie ai fantastici gadget tecnologici estratti dalla sua tasca quadri-dimensionale, Doraemon cercherà di aiutare Nobita a superare i guai quotidiani.",
-      "poster": "https://image.tmdb.org/t/p/w342/9YqdMXlPTQGLIG67vqZdsPdPC4T.jpg"
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w342/pH1zpLMuagE8wji4kg3SEJ1RB3.jpg"
     },
     {
       "id": "tmdb-series-IT-224377",
@@ -777,6 +763,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/dGzOXiVFZRfIWCPE82bYqfEOxb1.jpg"
     },
     {
+      "id": "tmdb-series-IT-5920",
+      "c": "IT",
+      "cat": "series",
+      "title": "The Mentalist",
+      "plat": "Streaming",
+      "time": "",
+      "score": 97,
+      "releaseDate": "2008-09-23",
+      "status": "popular",
+      "source": "tmdb",
+      "overview": "Un mentalist è in grado di manipolare il pensiero e il comportamento degli altri. The Mentalist è Patrick Jane, un famoso sensitivo, la cui moglie e il cui figlio vengono brutalmente assassinati da un inafferrabile serial killer chiamato John il Rosso. Sconvolto, Patrick ammette che le sue facoltà paranormali sono un imbroglio, decide di cambiare vita e di utilizzare le sue straordinarie capacità di osservazione e di analisi - qualità che gli avevano permesso di far credere di possedere doti paranormali - per assicurare i criminali alla giustizia.",
+      "poster": "https://image.tmdb.org/t/p/w342/k0kMdO52LpC5JWgd0uWEH7gqcCe.jpg"
+    },
+    {
       "id": "tmdb-series-IT-79744",
       "c": "IT",
       "cat": "series",
@@ -791,6 +791,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg"
     },
     {
+      "id": "tmdb-series-IT-33238",
+      "c": "IT",
+      "cat": "series",
+      "title": "런닝맨",
+      "plat": "Streaming",
+      "time": "",
+      "score": 97,
+      "releaseDate": "2010-07-11",
+      "status": "on_the_air",
+      "source": "tmdb",
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w342/15SMnscZqd7HZ0bzruatOcKUlOV.jpg"
+    },
+    {
       "id": "tmdb-series-IT-9537",
       "c": "IT",
       "cat": "series",
@@ -803,6 +817,20 @@
       "source": "tmdb",
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w342/bQCZvbyTJFWt3majCn37ykJBpIf.jpg"
+    },
+    {
+      "id": "tmdb-series-IT-65733",
+      "c": "IT",
+      "cat": "series",
+      "title": "Doraemon",
+      "plat": "Streaming",
+      "time": "",
+      "score": 96,
+      "releaseDate": "2005-04-22",
+      "status": "popular",
+      "source": "tmdb",
+      "overview": "Nobita Nobi è un bambino pigro e sfortunato, continuamente tormentato dai bulli Gian e Suneo. Per evitare che il suo misero futuro rovini le generazioni successive, dal XXII secolo giunge in suo aiuto Doraemon, un gatto robotico privo di orecchie. Grazie ai fantastici gadget tecnologici estratti dalla sua tasca quadri-dimensionale, Doraemon cercherà di aiutare Nobita a superare i guai quotidiani.",
+      "poster": "https://image.tmdb.org/t/p/w342/9YqdMXlPTQGLIG67vqZdsPdPC4T.jpg"
     },
     {
       "id": "tmdb-series-IT-1416",
@@ -861,32 +889,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/uoBwsiZNyOFDBh9WdDhpxc2JERM.jpg"
     },
     {
-      "id": "tmdb-series-IT-33238",
+      "id": "tmdb-series-IT-286160",
       "c": "IT",
       "cat": "series",
-      "title": "런닝맨",
+      "title": "美顺与长生",
       "plat": "Streaming",
       "time": "",
       "score": 96,
-      "releaseDate": "2010-07-11",
+      "releaseDate": "2026-12-28",
       "status": "on_the_air",
       "source": "tmdb",
       "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w342/15SMnscZqd7HZ0bzruatOcKUlOV.jpg"
-    },
-    {
-      "id": "tmdb-series-IT-57911",
-      "c": "IT",
-      "cat": "series",
-      "title": "Doraemon",
-      "plat": "Streaming",
-      "time": "",
-      "score": 95,
-      "releaseDate": "1979-04-02",
-      "status": "popular",
-      "source": "tmdb",
-      "overview": "Pigro e continuamente bersagliato dai compagni Gian e Suneo, lo studente elementare Nobita Nobi vive una quotidianità costellata di insuccessi. La sua vita cambia con l'arrivo di Doraemon, un gatto robotico inviato dal XXII secolo per salvarlo da un triste destino. Estraendo straordinari gadget dalla sua tasca quadri-dimensionale, Doraemon aiuterà Nobita a crescere e a conquistare la dolce Shizuka.",
-      "poster": "https://image.tmdb.org/t/p/w342/a8LwHrfrBRn2nEN9THo1tlpKiDN.jpg"
+      "poster": "https://image.tmdb.org/t/p/w342/sMYSDPQ4WAnXBA0lGMAGFGmwLQ.jpg"
     },
     {
       "id": "tmdb-series-IT-67384",
@@ -929,20 +943,6 @@
       "source": "tmdb",
       "overview": "Shinnosuke, detto Shin-chan, di cinque anni. Mamma, papà, amici, parenti, conoscenti o sconosciuti; non esiste nessuno in grado di resistere più di due minuti di fronte a questo bambino così pestifero e curioso.",
       "poster": "https://image.tmdb.org/t/p/w342/hHEW7BZbufaM0erzk0jtW5bB3gn.jpg"
-    },
-    {
-      "id": "tmdb-series-IT-78648",
-      "c": "IT",
-      "cat": "series",
-      "title": "놀라운 토요일",
-      "plat": "Streaming",
-      "time": "",
-      "score": 95,
-      "releaseDate": "2018-04-07",
-      "status": "on_the_air",
-      "source": "tmdb",
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w342/pnibkuL74C33GoKLTXAmF4nl3a6.jpg"
     },
     {
       "id": "tmdb-series-IT-5092",
@@ -1001,6 +1001,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/lahVy2ZYCDrVc5Rhgj1qqq4WIau.jpg"
     },
     {
+      "id": "tmdb-series-IT-130853",
+      "c": "IT",
+      "cat": "series",
+      "title": "Carl Hiaasen’s Bad Monkey",
+      "plat": "Streaming",
+      "time": "",
+      "score": 94,
+      "releaseDate": "2024-08-13",
+      "status": "on_the_air",
+      "source": "tmdb",
+      "overview": "Un detective diventato ispettore di ristoranti nel sud della Florida viene trascinato in un mondo di avidità e corruzione dopo che un turista trova un braccio mozzato mentre pesca. E sì, c’è anche una scimmia.",
+      "poster": "https://image.tmdb.org/t/p/w342/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg"
+    },
+    {
       "id": "tmdb-series-IT-34860",
       "c": "IT",
       "cat": "series",
@@ -1027,20 +1041,6 @@
       "source": "tmdb",
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w342/bq3Emv3pJLUyHvwGqiAXRwJvAmL.jpg"
-    },
-    {
-      "id": "tmdb-series-IT-91121",
-      "c": "IT",
-      "cat": "series",
-      "title": "놀면 뭐하니?",
-      "plat": "Streaming",
-      "time": "",
-      "score": 94,
-      "releaseDate": "2019-07-27",
-      "status": "on_the_air",
-      "source": "tmdb",
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w342/10dL6iCqPIaAoDq1CTBOrOmbsmo.jpg"
     },
     {
       "id": "tmdb-series-IT-70672",
@@ -1071,27 +1071,13 @@
       "poster": "https://image.tmdb.org/t/p/w342/ovOdOiGr0xHxB8rCwLSXAchCrta.jpg"
     },
     {
-      "id": "tmdb-series-IT-4656",
-      "c": "IT",
-      "cat": "series",
-      "title": "Raw",
-      "plat": "Streaming",
-      "time": "",
-      "score": 93,
-      "releaseDate": "1993-01-11",
-      "status": "on_the_air",
-      "source": "tmdb",
-      "overview": "Le migliori Superstar sono in azione ogni lunedì notte a Monday Night Raw, lo show più longevo della WWE.",
-      "poster": "https://image.tmdb.org/t/p/w342/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg"
-    },
-    {
       "id": "tmdb-series-IT-65270",
       "c": "IT",
       "cat": "series",
       "title": "라디오스타",
       "plat": "Streaming",
       "time": "",
-      "score": 93,
+      "score": 92,
       "releaseDate": "2007-05-30",
       "status": "on_the_air",
       "source": "tmdb",
@@ -1127,18 +1113,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/elXJzhz1dM0lO7fK2BfO2pVtC7l.jpg"
     },
     {
-      "id": "tmdb-series-IT-91759",
+      "id": "tmdb-series-IT-11890",
       "c": "IT",
       "cat": "series",
-      "title": "愛·回家之開心速遞",
+      "title": "Goede Tijden, Slechte Tijden",
       "plat": "Streaming",
       "time": "",
-      "score": 91,
-      "releaseDate": "2017-02-20",
-      "status": "popular",
+      "score": 90,
+      "releaseDate": "1990-10-01",
+      "status": "on_the_air",
       "source": "tmdb",
       "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w342/lgD4j9gUGmMckZpWWRJjorWqGVT.jpg"
+      "poster": "https://image.tmdb.org/t/p/w342/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg"
     },
     {
       "id": "tmdb-series-IT-22980",
@@ -1161,7 +1147,7 @@
       "title": "真情",
       "plat": "Streaming",
       "time": "",
-      "score": 83,
+      "score": 81,
       "releaseDate": "1995-05-15",
       "status": "popular",
       "source": "tmdb",
@@ -1281,18 +1267,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/eGAlr3BftYVkPdDnwctHx17r89R.jpg"
     },
     {
-      "id": "tmdb-movie-FR-1705737",
+      "id": "tmdb-movie-FR-1293968",
       "c": "FR",
       "cat": "movie",
-      "title": "Rédemptions",
+      "title": "Okinawa",
       "plat": "In uscita",
       "time": "",
       "score": 98,
-      "releaseDate": "2027-01-06",
+      "releaseDate": "2027-01-10",
       "status": "upcoming",
       "source": "tmdb",
-      "overview": "Marcel, un tueur à gages à la retraite, est forcé de reprendre du service et de commettre deux meurtres à Montréal. Ce faisant, il initie, sans le savoir, une suite d’événements fortuits qui finiront par mettre en danger la vie de sa propre fille à Paris.",
-      "poster": "https://image.tmdb.org/t/p/w342/7J2p2q22uIdtVVBI53f2BAbzrnS.jpg"
+      "overview": "Okinawa, 1952. Sous occupation américaine, de jeunes rebelles pillent des provisions dans les bases militaires pour les distribuer aux plus pauvres. Lors d’un raid, leur chef Onn disparaît sans laisser de trace. Vingt ans plus tard, entre guerre du Vietnam et rétrocession de l’île au Japon, son meilleur ami, sa compagne et son frère tentent toujours de découvrir ce qui s’est joué pour Onn cette nuit-là, tandis que la révolte gronde sur une île qui aspire à retrouver sa liberté.",
+      "poster": "https://image.tmdb.org/t/p/w342/dG3lIC1EbYyjBCnSgYHaZVNLYKh.jpg"
     },
     {
       "id": "tmdb-movie-FR-1421903",
@@ -1323,18 +1309,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/azWI4Py1Lgo99nKgrRRQK3g4rFZ.jpg"
     },
     {
-      "id": "tmdb-movie-FR-1364629",
+      "id": "tmdb-movie-FR-1172597",
       "c": "FR",
       "cat": "movie",
-      "title": "La Deuxième fille",
+      "title": "LOVEBIRDS",
       "plat": "In uscita",
       "time": "",
       "score": 97,
       "releaseDate": "2027-01-27",
       "status": "upcoming",
       "source": "tmdb",
-      "overview": "Une jeune Chinoise grandit de ses 6 ans à ses 18 ans entre trois familles, qui lui donnent chacune un nouveau nom et une nouvelle vie. En quête d'appartenance et d'amour, elle doit affronter le poids de son passé et l'incertitude de son avenir, jusqu'à ce qu'elle trouve sa propre voie.",
-      "poster": "https://image.tmdb.org/t/p/w342/7LwCBbjmSq3ZpZq1To1XiIyZteC.jpg"
+      "overview": "Tania, une jeune inséparable bosseuse et romantique rencontre enfin l’oiseau de sa vie. Lorsque ce dernier est kidnappé et livré à une rédactrice de mode new-yorkaise, elle décide de traverser le pays pour retrouver son âme sœur, accompagnée d’un couple d’amis et de George, un pigeon cynique.",
+      "poster": "https://image.tmdb.org/t/p/w342/tjPUSSZ1Fhr1FhXkDFYjONs4e62.jpg"
     },
     {
       "id": "tmdb-movie-FR-1400336",
@@ -1365,20 +1351,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/6igPcpRqTffhFPodhJbWWWYRFP5.jpg"
     },
     {
-      "id": "tmdb-movie-FR-1712229",
-      "c": "FR",
-      "cat": "movie",
-      "title": "Palimpseste",
-      "plat": "In uscita",
-      "time": "",
-      "score": 97,
-      "releaseDate": "2027-01-15",
-      "status": "upcoming",
-      "source": "tmdb",
-      "overview": "Une peintre en quête de perfection entame le chantier d’une œuvre impossible.",
-      "poster": "https://image.tmdb.org/t/p/w342/1yic1SUnj5xIQ1Bbqs7a3tcOeOQ.jpg"
-    },
-    {
       "id": "tmdb-movie-FR-687163",
       "c": "FR",
       "cat": "movie",
@@ -1405,6 +1377,20 @@
       "source": "tmdb",
       "overview": "Devil Homura a réécrit la réalité pour offrir à Madoka et à ses amies une vie paisible. Des anomalies viennent toutefois perturber ce monde apparemment parfait : deux nouvelles Magical Girls surgissent à la recherche de la Loi des Cycles, tandis que la sorcière Walpurgisnacht réapparaît.",
       "poster": "https://image.tmdb.org/t/p/w342/tc7wW6whJSvxM9f5RdqmQVpdl6n.jpg"
+    },
+    {
+      "id": "tmdb-movie-FR-1705737",
+      "c": "FR",
+      "cat": "movie",
+      "title": "Rédemptions",
+      "plat": "In uscita",
+      "time": "",
+      "score": 97,
+      "releaseDate": "2027-01-06",
+      "status": "upcoming",
+      "source": "tmdb",
+      "overview": "Marcel, un tueur à gages à la retraite, est forcé de reprendre du service et de commettre deux meurtres à Montréal. Ce faisant, il initie, sans le savoir, une suite d’événements fortuits qui finiront par mettre en danger la vie de sa propre fille à Paris.",
+      "poster": "https://image.tmdb.org/t/p/w342/7J2p2q22uIdtVVBI53f2BAbzrnS.jpg"
     },
     {
       "id": "tmdb-movie-FR-969681",
@@ -1519,18 +1505,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/e0WY2Y5ED4KvAY1QXdroyMDHVwu.jpg"
     },
     {
-      "id": "tmdb-movie-FR-1172597",
+      "id": "tmdb-movie-FR-1712229",
       "c": "FR",
       "cat": "movie",
-      "title": "LOVEBIRDS",
+      "title": "Palimpseste",
       "plat": "In uscita",
       "time": "",
       "score": 96,
-      "releaseDate": "2027-01-27",
+      "releaseDate": "2027-01-15",
       "status": "upcoming",
       "source": "tmdb",
-      "overview": "Tania, une jeune inséparable bosseuse et romantique rencontre enfin l’oiseau de sa vie. Lorsque ce dernier est kidnappé et livré à une rédactrice de mode new-yorkaise, elle décide de traverser le pays pour retrouver son âme sœur, accompagnée d’un couple d’amis et de George, un pigeon cynique.",
-      "poster": "https://image.tmdb.org/t/p/w342/tjPUSSZ1Fhr1FhXkDFYjONs4e62.jpg"
+      "overview": "Une peintre en quête de perfection entame le chantier d’une œuvre impossible.",
+      "poster": "https://image.tmdb.org/t/p/w342/1yic1SUnj5xIQ1Bbqs7a3tcOeOQ.jpg"
     },
     {
       "id": "tmdb-movie-FR-940009",
@@ -1573,20 +1559,6 @@
       "source": "tmdb",
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w342/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg"
-    },
-    {
-      "id": "tmdb-movie-FR-1560399",
-      "c": "FR",
-      "cat": "movie",
-      "title": "7h40 ce matin-là",
-      "plat": "In uscita",
-      "time": "",
-      "score": 95,
-      "releaseDate": "2027-01-20",
-      "status": "upcoming",
-      "source": "tmdb",
-      "overview": "Automne 2011. Un matin, une femme arrive en lisière d’une ville de la Drôme. Un centre commercial, un garage, une cafétéria où elle se fait engager comme serveuse. Alice a passé vingt ans au Québec, c’est ce qu’elle dit. Dans un garage voisin, elle se lie avec un jeune mécano de vingt-cinq ans, Milo. Sans rien dire d’elle, elle se rapproche de lui, observe sa vie et ses liens troubles avec la jeunesse dorée d’un proche manoir. Milo est en quête de quelque chose, Alice aussi…",
-      "poster": "https://image.tmdb.org/t/p/w342/32n0guJ0fJcClYAARRbhp5vk8AZ.jpg"
     },
     {
       "id": "tmdb-movie-FR-1408207",
@@ -1657,6 +1629,20 @@
       "source": "tmdb",
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w342/jc1SybJxwSqZMATFghslCk011Wp.jpg"
+    },
+    {
+      "id": "tmdb-movie-FR-1534529",
+      "c": "FR",
+      "cat": "movie",
+      "title": "L’apocalypse a déjà eu lieu",
+      "plat": "In uscita",
+      "time": "",
+      "score": 95,
+      "releaseDate": "2027-01-13",
+      "status": "upcoming",
+      "source": "tmdb",
+      "overview": "Dans la « Nouvelle-Grande-Russie » de Vladimir Poutine, des bulldozers menacent les cités de garages, villes clandestines qui se développèrent dans l’effondrement de l’URSS. Ici vivent les survivants de cette apocalypse : les Garagniki. Avec eux, nous remontons le temps et l’Histoire dans une Russie parallèle, souterraine, fantastique…",
+      "poster": "https://image.tmdb.org/t/p/w342/hnGWPZpVaxGxClw6iDSciq83CyX.jpg"
     },
     {
       "id": "tmdb-movie-FR-1706729",
@@ -1757,6 +1743,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"
     },
     {
+      "id": "tmdb-movie-FR-1560399",
+      "c": "FR",
+      "cat": "movie",
+      "title": "7h40 ce matin-là",
+      "plat": "In uscita",
+      "time": "",
+      "score": 94,
+      "releaseDate": "2027-01-20",
+      "status": "upcoming",
+      "source": "tmdb",
+      "overview": "Automne 2011. Un matin, une femme arrive en lisière d’une ville de la Drôme. Un centre commercial, un garage, une cafétéria où elle se fait engager comme serveuse. Alice a passé vingt ans au Québec, c’est ce qu’elle dit. Dans un garage voisin, elle se lie avec un jeune mécano de vingt-cinq ans, Milo. Sans rien dire d’elle, elle se rapproche de lui, observe sa vie et ses liens troubles avec la jeunesse dorée d’un proche manoir. Milo est en quête de quelque chose, Alice aussi…",
+      "poster": "https://image.tmdb.org/t/p/w342/32n0guJ0fJcClYAARRbhp5vk8AZ.jpg"
+    },
+    {
       "id": "tmdb-movie-FR-1421967",
       "c": "FR",
       "cat": "movie",
@@ -1785,18 +1785,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/qY5KwIwC3MsfFXLEVVnR8GJFMro.jpg"
     },
     {
-      "id": "tmdb-movie-FR-1506476",
+      "id": "tmdb-movie-FR-1553969",
       "c": "FR",
       "cat": "movie",
-      "title": "La Troisième nuit",
-      "plat": "In uscita",
+      "title": "Le Fils idéal",
+      "plat": "Al cinema",
       "time": "",
       "score": 94,
-      "releaseDate": "2027-01-20",
-      "status": "upcoming",
+      "releaseDate": "2027-01-06",
+      "status": "now_playing",
       "source": "tmdb",
-      "overview": "Août 1942. En pleine occupation, le gouvernement de Vichy organise une rafle massive, durant laquelle des centaines de familles juives sont arrêtées. Gilbert Lesage, jeune fonctionnaire, est chargé de mettre en place une commission pour statuer sur leur sort. L'abbé Glasberg, humanitaire engagé, tente quant à lui d’en détourner la mécanique pour la transformer en instrument de résistance. Face à la froideur implacable de la bureaucratie de Vichy, les deux hommes vont devoir unir leurs forces dans l’espoir de sauver la vie de centaines d’innocents.",
-      "poster": "https://image.tmdb.org/t/p/w342/dRqvo96SFmTvml2mUzw2FbFQbYh.jpg"
+      "overview": "Dans un futur proche, Otone et son mari Kensuke, qui ont perdu leur enfant, se voient proposer un robot humanoïde totalement identique à leur fils.",
+      "poster": "https://image.tmdb.org/t/p/w342/7VtONgweCAUj5YqF4m0X9BHPPKa.jpg"
     },
     {
       "id": "tmdb-movie-FR-621304",
@@ -1813,34 +1813,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/2Sh2uCJNwlaMxYqBO0Yu8Yd5DeE.jpg"
     },
     {
-      "id": "tmdb-movie-FR-1675315",
-      "c": "FR",
-      "cat": "movie",
-      "title": "லவ் பைட்",
-      "plat": "Al cinema",
-      "time": "",
-      "score": 94,
-      "releaseDate": "2026-12-18",
-      "status": "now_playing",
-      "source": "tmdb",
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w342/mgCiVla1zKYB7AUuBF0vZOtdNkc.jpg"
-    },
-    {
-      "id": "tmdb-movie-FR-1534529",
-      "c": "FR",
-      "cat": "movie",
-      "title": "L’apocalypse a déjà eu lieu",
-      "plat": "In uscita",
-      "time": "",
-      "score": 93,
-      "releaseDate": "2027-01-13",
-      "status": "upcoming",
-      "source": "tmdb",
-      "overview": "Dans la « Nouvelle-Grande-Russie » de Vladimir Poutine, des bulldozers menacent les cités de garages, villes clandestines qui se développèrent dans l’effondrement de l’URSS. Ici vivent les survivants de cette apocalypse : les Garagniki. Avec eux, nous remontons le temps et l’Histoire dans une Russie parallèle, souterraine, fantastique…",
-      "poster": "https://image.tmdb.org/t/p/w342/hnGWPZpVaxGxClw6iDSciq83CyX.jpg"
-    },
-    {
       "id": "tmdb-movie-FR-1422041",
       "c": "FR",
       "cat": "movie",
@@ -1855,32 +1827,32 @@
       "poster": "https://image.tmdb.org/t/p/w342/qPRSua5y2CvqBgi2w1UhzQWOegw.jpg"
     },
     {
-      "id": "tmdb-movie-FR-1553969",
+      "id": "tmdb-movie-FR-1506476",
       "c": "FR",
       "cat": "movie",
-      "title": "Le Fils idéal",
-      "plat": "Al cinema",
+      "title": "La Troisième nuit",
+      "plat": "In uscita",
       "time": "",
       "score": 93,
-      "releaseDate": "2027-01-06",
-      "status": "now_playing",
+      "releaseDate": "2027-01-20",
+      "status": "upcoming",
       "source": "tmdb",
-      "overview": "Dans un futur proche, Otone et son mari Kensuke, qui ont perdu leur enfant, se voient proposer un robot humanoïde totalement identique à leur fils.",
-      "poster": "https://image.tmdb.org/t/p/w342/7VtONgweCAUj5YqF4m0X9BHPPKa.jpg"
+      "overview": "Août 1942. En pleine occupation, le gouvernement de Vichy organise une rafle massive, durant laquelle des centaines de familles juives sont arrêtées. Gilbert Lesage, jeune fonctionnaire, est chargé de mettre en place une commission pour statuer sur leur sort. L'abbé Glasberg, humanitaire engagé, tente quant à lui d’en détourner la mécanique pour la transformer en instrument de résistance. Face à la froideur implacable de la bureaucratie de Vichy, les deux hommes vont devoir unir leurs forces dans l’espoir de sauver la vie de centaines d’innocents.",
+      "poster": "https://image.tmdb.org/t/p/w342/dRqvo96SFmTvml2mUzw2FbFQbYh.jpg"
     },
     {
-      "id": "tmdb-series-FR-72974",
+      "id": "tmdb-movie-FR-1520592",
       "c": "FR",
-      "cat": "series",
-      "title": "Downtown no Gaki no Tsukai ya Arahende!!",
-      "plat": "Streaming",
+      "cat": "movie",
+      "title": "River",
+      "plat": "In uscita",
       "time": "",
-      "score": 99,
-      "releaseDate": "1989-10-03",
-      "status": "popular",
+      "score": 93,
+      "releaseDate": "2027-01-20",
+      "status": "upcoming",
       "source": "tmdb",
-      "overview": "Une émission de variétés japonaise animée par le célèbre duo comique japonais Downtown, avec la participation de l'humoriste Hōsei Tsukitei (anciennement connu sous le nom de Hōsei Yamasaki) et du duo comique Cocorico en tant que coanimateurs.",
-      "poster": "https://image.tmdb.org/t/p/w342/59IPwylg1xLeYigjH9bDauN7MCq.jpg"
+      "overview": "Il n'y a plus de soleil. Plus de moteur sur le bateau. Pas de réseau. Mais il y a quelqu'un sur la rive. À l'affût.",
+      "poster": "https://image.tmdb.org/t/p/w342/vxykugHZYZoR8NBtcecLBXncB9K.jpg"
     },
     {
       "id": "tmdb-series-FR-337372",
@@ -1897,6 +1869,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg"
     },
     {
+      "id": "tmdb-series-FR-338938",
+      "c": "FR",
+      "cat": "series",
+      "title": "后会友期",
+      "plat": "Streaming",
+      "time": "",
+      "score": 98,
+      "releaseDate": "2026-10-22",
+      "status": "on_the_air",
+      "source": "tmdb",
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w342/pH1zpLMuagE8wji4kg3SEJ1RB3.jpg"
+    },
+    {
       "id": "tmdb-series-FR-9537",
       "c": "FR",
       "cat": "series",
@@ -1909,20 +1895,6 @@
       "source": "tmdb",
       "overview": "Une comédie légère basée sur la vie quotidienne d'une famille japonaise \"normale\". La famille Tachibana se compose d'une mère au foyer, d'un père salarié et des adolescents Mikan et Yuzuhiko.",
       "poster": "https://image.tmdb.org/t/p/w342/bQCZvbyTJFWt3majCn37ykJBpIf.jpg"
-    },
-    {
-      "id": "tmdb-series-FR-65733",
-      "c": "FR",
-      "cat": "series",
-      "title": "Doraemon",
-      "plat": "Streaming",
-      "time": "",
-      "score": 97,
-      "releaseDate": "2005-04-22",
-      "status": "on_the_air",
-      "source": "tmdb",
-      "overview": "Les aventures du chat bleu.",
-      "poster": "https://image.tmdb.org/t/p/w342/9YqdMXlPTQGLIG67vqZdsPdPC4T.jpg"
     },
     {
       "id": "tmdb-series-FR-224377",
@@ -1939,6 +1911,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/Aahio8n39glkstegtRvMA3qqk2a.jpg"
     },
     {
+      "id": "tmdb-series-FR-5920",
+      "c": "FR",
+      "cat": "series",
+      "title": "Mentalist",
+      "plat": "Streaming",
+      "time": "",
+      "score": 97,
+      "releaseDate": "2008-09-23",
+      "status": "popular",
+      "source": "tmdb",
+      "overview": "Un mentaliste utilise ses extraordinaires dons d'observation pour résoudre des crimes en tant que consultant du CBI. Une façon pour lui de contribuer à la justice et de démasquer le mystérieux tueur en série qui a assassiné son épouse et sa fille…",
+      "poster": "https://image.tmdb.org/t/p/w342/dGRoQRWjGac97wqp6WuLnRsZDpc.jpg"
+    },
+    {
       "id": "tmdb-series-FR-107113",
       "c": "FR",
       "cat": "series",
@@ -1953,6 +1939,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/ahykwOh8O5qAmPUwJnOn3aKXs0S.jpg"
     },
     {
+      "id": "tmdb-series-FR-33238",
+      "c": "FR",
+      "cat": "series",
+      "title": "Running Man",
+      "plat": "Streaming",
+      "time": "",
+      "score": 97,
+      "releaseDate": "2010-07-11",
+      "status": "on_the_air",
+      "source": "tmdb",
+      "overview": "Les présentateurs de l'émission sont au nombre de 7, ils affrontent seul ou ensemble les invités afin de gagner la « course finale » et de gagner des « Running Ball ». Ces dernières sont utiles pour éviter tout genre de punitions qui varient selon les épisodes. Les présentateurs sont la plupart du temps mélangés avec les invités pour rendre les défis plus équitables étant donné que les présentateurs connaissent déjà à l'avance certains jeux contrairement aux invités.",
+      "poster": "https://image.tmdb.org/t/p/w342/15SMnscZqd7HZ0bzruatOcKUlOV.jpg"
+    },
+    {
       "id": "tmdb-series-FR-79744",
       "c": "FR",
       "cat": "series",
@@ -1965,6 +1965,20 @@
       "source": "tmdb",
       "overview": "John Nolan, le rookie le plus âgé du LAPD, utilise son expérience de vie, sa détermination et son sens de l’humour pour suivre des recrues âgées de 20 ans de moins que lui.",
       "poster": "https://image.tmdb.org/t/p/w342/aOXBLBRg7M5D2Zrs5luKD5cDB8O.jpg"
+    },
+    {
+      "id": "tmdb-series-FR-65733",
+      "c": "FR",
+      "cat": "series",
+      "title": "Doraemon",
+      "plat": "Streaming",
+      "time": "",
+      "score": 96,
+      "releaseDate": "2005-04-22",
+      "status": "popular",
+      "source": "tmdb",
+      "overview": "Les aventures du chat bleu.",
+      "poster": "https://image.tmdb.org/t/p/w342/9YqdMXlPTQGLIG67vqZdsPdPC4T.jpg"
     },
     {
       "id": "tmdb-series-FR-1416",
@@ -2023,18 +2037,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/HPoy0TYWdHLQ0TNXlKAdlSB6q.jpg"
     },
     {
-      "id": "tmdb-series-FR-33238",
+      "id": "tmdb-series-FR-286160",
       "c": "FR",
       "cat": "series",
-      "title": "Running Man",
+      "title": "美顺与长生",
       "plat": "Streaming",
       "time": "",
       "score": 96,
-      "releaseDate": "2010-07-11",
+      "releaseDate": "2026-12-28",
       "status": "on_the_air",
       "source": "tmdb",
-      "overview": "Les présentateurs de l'émission sont au nombre de 7, ils affrontent seul ou ensemble les invités afin de gagner la « course finale » et de gagner des « Running Ball ». Ces dernières sont utiles pour éviter tout genre de punitions qui varient selon les épisodes. Les présentateurs sont la plupart du temps mélangés avec les invités pour rendre les défis plus équitables étant donné que les présentateurs connaissent déjà à l'avance certains jeux contrairement aux invités.",
-      "poster": "https://image.tmdb.org/t/p/w342/15SMnscZqd7HZ0bzruatOcKUlOV.jpg"
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w342/sMYSDPQ4WAnXBA0lGMAGFGmwLQ.jpg"
     },
     {
       "id": "tmdb-series-FR-40663",
@@ -2051,20 +2065,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/lahVy2ZYCDrVc5Rhgj1qqq4WIau.jpg"
     },
     {
-      "id": "tmdb-series-FR-57911",
-      "c": "FR",
-      "cat": "series",
-      "title": "Doraemon",
-      "plat": "Streaming",
-      "time": "",
-      "score": 95,
-      "releaseDate": "1979-04-02",
-      "status": "popular",
-      "source": "tmdb",
-      "overview": "Doraemon est une série télévisée animée créée par Fujiko F. Fujio et basée sur la série manga du même nom. Cet anime est le successeur beaucoup plus réussi de l'anime de 1973.",
-      "poster": "https://image.tmdb.org/t/p/w342/a8LwHrfrBRn2nEN9THo1tlpKiDN.jpg"
-    },
-    {
       "id": "tmdb-series-FR-67384",
       "c": "FR",
       "cat": "series",
@@ -2077,6 +2077,20 @@
       "source": "tmdb",
       "overview": "Jadis avocat puissant, Billy McBride est désormais fini et lessivé et passe plus de temps au bar qu'en salle d'audience. Lorsqu'il accepte à contre-cœur d'entamer une affaire de mort suspecte contre le plus gros client du grand cabinet d'avocats qu'il a aidé à monter, Billy et sa drôle d'équipe découvrent un vaste complot mortel, opposant chacun dans un procès fatidique contre le grand Goliath.",
       "poster": "https://image.tmdb.org/t/p/w342/b7ygC3GRaq4xc0nkWdGnydtMfvD.jpg"
+    },
+    {
+      "id": "tmdb-series-FR-1434",
+      "c": "FR",
+      "cat": "series",
+      "title": "Les Griffin",
+      "plat": "Streaming",
+      "time": "",
+      "score": 95,
+      "releaseDate": "1999-01-31",
+      "status": "popular",
+      "source": "tmdb",
+      "overview": "La famille Griffin habite à Quahog, charmante petite bourgade américaine. Peter, le père, a érigé la fainéantise en philosophie de vie. Lois, la mère, est à la fois la femme au foyer bonne à tout faire et le cerveau de la famille. Chris, le fils, a hérité de son père ses formes généreuses et ses préoccupations favorites sont manger, surfer sur le web et manger. Megan, la fille, est l'archétype de l'adolescente en crise : elle ne s'aime pas et, en même temps, attend désespérément son prince. Stewie, le petit dernier, a pour ambition de conquérir le monde. Même Brian, le chien, est complètement fou, ou plutôt très intelligent : il parle, philosophe, débat… Bienvenue chez les Griffin !",
+      "poster": "https://image.tmdb.org/t/p/w342/7nHl3OHUSTHgslQxJUzNSy9vxqo.jpg"
     },
     {
       "id": "tmdb-series-FR-549",
@@ -2105,20 +2119,6 @@
       "source": "tmdb",
       "overview": "Turbulent et pas très bien élevé, Shin Chan ne sait pas faire la différence entre une bonne et une mauvaise action. Là où il passe, le chaos s'installe.",
       "poster": "https://image.tmdb.org/t/p/w342/hHEW7BZbufaM0erzk0jtW5bB3gn.jpg"
-    },
-    {
-      "id": "tmdb-series-FR-78648",
-      "c": "FR",
-      "cat": "series",
-      "title": "놀라운 토요일",
-      "plat": "Streaming",
-      "time": "",
-      "score": 95,
-      "releaseDate": "2018-04-07",
-      "status": "on_the_air",
-      "source": "tmdb",
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w342/pnibkuL74C33GoKLTXAmF4nl3a6.jpg"
     },
     {
       "id": "tmdb-series-FR-5092",
@@ -2163,6 +2163,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/auruoMM9a9c4diotHvI5v7dKFbF.jpg"
     },
     {
+      "id": "tmdb-series-FR-130853",
+      "c": "FR",
+      "cat": "series",
+      "title": "Carl Hiaasen's Bad Monkey",
+      "plat": "Streaming",
+      "time": "",
+      "score": 94,
+      "releaseDate": "2024-08-13",
+      "status": "on_the_air",
+      "source": "tmdb",
+      "overview": "Un policier devenu inspecteur de restaurants dans le sud de la Floride se retrouve entraîné dans un monde cupide et corrompu quand un touriste découvre un bras coupé en pêchant. Et oui, il y a un singe.",
+      "poster": "https://image.tmdb.org/t/p/w342/JyN39opxpdlRPqZBDRoYEzd1fS.jpg"
+    },
+    {
       "id": "tmdb-series-FR-70672",
       "c": "FR",
       "cat": "series",
@@ -2205,20 +2219,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/bq3Emv3pJLUyHvwGqiAXRwJvAmL.jpg"
     },
     {
-      "id": "tmdb-series-FR-91121",
-      "c": "FR",
-      "cat": "series",
-      "title": "놀면 뭐하니?",
-      "plat": "Streaming",
-      "time": "",
-      "score": 94,
-      "releaseDate": "2019-07-27",
-      "status": "on_the_air",
-      "source": "tmdb",
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w342/10dL6iCqPIaAoDq1CTBOrOmbsmo.jpg"
-    },
-    {
       "id": "tmdb-series-FR-153485",
       "c": "FR",
       "cat": "series",
@@ -2233,27 +2233,13 @@
       "poster": "https://image.tmdb.org/t/p/w342/ovOdOiGr0xHxB8rCwLSXAchCrta.jpg"
     },
     {
-      "id": "tmdb-series-FR-4656",
-      "c": "FR",
-      "cat": "series",
-      "title": "WWE Raw",
-      "plat": "Streaming",
-      "time": "",
-      "score": 93,
-      "releaseDate": "1993-01-11",
-      "status": "on_the_air",
-      "source": "tmdb",
-      "overview": "Chaque semaine, les supertars de Raw s'affrontent dans le ring mais également en dehors. Combats acharnés, prises impressionnantes, les catcheurs sont prêts à tout pour remporter la victoire. Depuis le 1000e épisode du show, diffusé le 23 juillet 2012, WWE Raw passe à un format de trois heures au lieu de deux, format auparavant réservé aux épisodes spéciaux.",
-      "poster": "https://image.tmdb.org/t/p/w342/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg"
-    },
-    {
       "id": "tmdb-series-FR-65270",
       "c": "FR",
       "cat": "series",
       "title": "라디오스타",
       "plat": "Streaming",
       "time": "",
-      "score": 93,
+      "score": 92,
       "releaseDate": "2007-05-30",
       "status": "on_the_air",
       "source": "tmdb",
@@ -2275,20 +2261,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/wsTjWy6NE2s3h0neChr0D92ddwI.jpg"
     },
     {
-      "id": "tmdb-series-FR-91759",
-      "c": "FR",
-      "cat": "series",
-      "title": "Come Home Love: Lo and Behold",
-      "plat": "Streaming",
-      "time": "",
-      "score": 91,
-      "releaseDate": "2017-02-20",
-      "status": "popular",
-      "source": "tmdb",
-      "overview": "Hung Sue Gan partant du bas, a créé sa propre entreprise de logistique, qui fonctionne maintenant bien. Sa seule préoccupation maintenant, ce sont ses trois filles. Sa fille aînée a immigré à l'étranger. Sa deuxième fille, Hung Yeuk Shui, a atteint l'âge du mariage, mais n'a aucun espoir de se marier de si tôt.  Hung Sue Yan, le frère de Hung Sue Gan, emménage avec la famille, mettant temporairement fin à sa vie de photographe nomade. Il rejoint l'entreprise de Hung Yeuk Shui et rencontre Ko Pak Fei, le directeur d'une boutique en ligne. Depuis que Hung Sue Yan a emménagé, une série d'événements étranges se sont produits dans la famille. Après enquête, la source est retrouvée jusqu'à Lung Ging Fung, un jeune homme prometteur qui est le fils du magnat des grands magasins Lung Gam Wai.",
-      "poster": "https://image.tmdb.org/t/p/w342/lgD4j9gUGmMckZpWWRJjorWqGVT.jpg"
-    },
-    {
       "id": "tmdb-series-FR-18495",
       "c": "FR",
       "cat": "series",
@@ -2301,6 +2273,20 @@
       "source": "tmdb",
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w342/elXJzhz1dM0lO7fK2BfO2pVtC7l.jpg"
+    },
+    {
+      "id": "tmdb-series-FR-11890",
+      "c": "FR",
+      "cat": "series",
+      "title": "Goede Tijden, Slechte Tijden",
+      "plat": "Streaming",
+      "time": "",
+      "score": 90,
+      "releaseDate": "1990-10-01",
+      "status": "on_the_air",
+      "source": "tmdb",
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w342/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg"
     },
     {
       "id": "tmdb-series-FR-22980",
@@ -2317,32 +2303,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg"
     },
     {
-      "id": "tmdb-series-FR-15844",
-      "c": "FR",
-      "cat": "series",
-      "title": "真情",
-      "plat": "Streaming",
-      "time": "",
-      "score": 83,
-      "releaseDate": "1995-05-15",
-      "status": "popular",
-      "source": "tmdb",
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w342/fpOAhBePSowxPsRUUT0ov9tMXwc.jpg"
-    },
-    {
-      "id": "tmdb-movie-ES-1456349",
+      "id": "tmdb-movie-ES-1433583",
       "c": "ES",
       "cat": "movie",
-      "title": "Un simple accidente",
+      "title": "Oro sin ley",
       "plat": "Al cinema",
       "time": "",
       "score": 100,
-      "releaseDate": "2025-10-17",
+      "releaseDate": "2026-11-27",
       "status": "now_playing",
       "source": "tmdb",
-      "overview": "Un hombre conduce de noche con su esposa embarazada cuando atropella y mata a un perro, lo que le obliga a llevar el coche a un taller dirigido por un hombre que se parece al oficial que lo torturó en prisión.",
-      "poster": "https://image.tmdb.org/t/p/w342/xEOFCfTqmee7nmuC2r4UEsMI39a.jpg"
+      "overview": "Oregón, 1933. Samuel Murphy (Ethan Hawke) es separado de su hija y enviado a un campo de trabajo. Un día, el alcaide Clancy (Russell Crowe) le ofrece la posibilidad de liberarlo si consigue pasar oro de contrabando a través de una peligrosa senda salvaje. ¿Hasta dónde será capaz de llegar Murphy por reencontrarse con su querida hija?",
+      "poster": "https://image.tmdb.org/t/p/w342/hTT42eBEiYcpgRormrS8re82Nt9.jpg"
     },
     {
       "id": "tmdb-movie-ES-1003596",
@@ -2401,32 +2373,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg"
     },
     {
-      "id": "tmdb-movie-ES-539745",
+      "id": "tmdb-movie-ES-1213227",
       "c": "ES",
       "cat": "movie",
-      "title": "Rebelión en la Granja",
+      "title": "Tren",
       "plat": "Al cinema",
       "time": "",
       "score": 99,
-      "releaseDate": "2026-12-18",
+      "releaseDate": "2026-12-04",
       "status": "now_playing",
       "source": "tmdb",
-      "overview": "Un grupo de animales se rebelan contra sus dueños y toman el poder de la granja. Nueva adaptación del clásico de George Orwell.",
-      "poster": "https://image.tmdb.org/t/p/w342/aFsH3TwArSmd0riZUD3JfpV1Rnx.jpg"
-    },
-    {
-      "id": "tmdb-movie-ES-1315657",
-      "c": "ES",
-      "cat": "movie",
-      "title": "Cartas de estado",
-      "plat": "Al cinema",
-      "time": "",
-      "score": 98,
-      "releaseDate": "2026-12-18",
-      "status": "now_playing",
-      "source": "tmdb",
-      "overview": "Una reconocida actriz de teatro y su pareja, dramaturgo y profesor universitario, disfrutan de una vida acomodada en Ankara junto a su hija adolescente. Pero el estreno de una de sus obras los convierte en objetivo del Estado turco y desencadena una persecución que amenaza con arrebatárselo todo. Obligados a abandonar su vida y empezar de nuevo, tendrán que enfrentarse a una presión cada vez mayor que pondrá a prueba sus convicciones, su relación y el futuro de su familia.",
-      "poster": "https://image.tmdb.org/t/p/w342/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg"
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w342/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg"
     },
     {
       "id": "tmdb-movie-ES-1457866",
@@ -2471,6 +2429,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/arJSTCDZ1Q34c6aXZxZJF9XuhhQ.jpg"
     },
     {
+      "id": "tmdb-movie-ES-539745",
+      "c": "ES",
+      "cat": "movie",
+      "title": "Rebelión en la Granja",
+      "plat": "Al cinema",
+      "time": "",
+      "score": 98,
+      "releaseDate": "2026-12-18",
+      "status": "now_playing",
+      "source": "tmdb",
+      "overview": "Un grupo de animales se rebelan contra sus dueños y toman el poder de la granja. Nueva adaptación del clásico de George Orwell.",
+      "poster": "https://image.tmdb.org/t/p/w342/aFsH3TwArSmd0riZUD3JfpV1Rnx.jpg"
+    },
+    {
       "id": "tmdb-movie-ES-1566156",
       "c": "ES",
       "cat": "movie",
@@ -2497,6 +2469,34 @@
       "source": "tmdb",
       "overview": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
       "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg"
+    },
+    {
+      "id": "tmdb-movie-ES-1315657",
+      "c": "ES",
+      "cat": "movie",
+      "title": "Cartas de estado",
+      "plat": "Al cinema",
+      "time": "",
+      "score": 97,
+      "releaseDate": "2026-12-18",
+      "status": "now_playing",
+      "source": "tmdb",
+      "overview": "Una reconocida actriz de teatro y su pareja, dramaturgo y profesor universitario, disfrutan de una vida acomodada en Ankara junto a su hija adolescente. Pero el estreno de una de sus obras los convierte en objetivo del Estado turco y desencadena una persecución que amenaza con arrebatárselo todo. Obligados a abandonar su vida y empezar de nuevo, tendrán que enfrentarse a una presión cada vez mayor que pondrá a prueba sus convicciones, su relación y el futuro de su familia.",
+      "poster": "https://image.tmdb.org/t/p/w342/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg"
+    },
+    {
+      "id": "tmdb-movie-ES-1777750",
+      "c": "ES",
+      "cat": "movie",
+      "title": "Detective Conan: El caso especial número 30",
+      "plat": "Al cinema",
+      "time": "",
+      "score": 97,
+      "releaseDate": "2026-12-25",
+      "status": "now_playing",
+      "source": "tmdb",
+      "overview": "Mientras el público se entusiasma con la emisión del nuevo billete de 10.000 yenes con el diseño de la «Torre Toto», Conan y la Liga de Detectives Juveniles, junto con el Profesor Agasa, Ran y Sonoko, visitan la fábrica de Nagano de la Oficina de Impresión de Billetes de Japón. Mientras tanto, en el Departamento de Policía Metropolitana, se reúnen el Superintendente Kuroda, Megure, Sato, Takagi y otros miembros de la Primera División de Investigación. Una técnica de tasación de documentos determina que el billete de 10.000 yenes hallado en un caso de asesinato investigado por Sato y Takagi es falso, y se establece una sede para la investigación.",
+      "poster": "https://image.tmdb.org/t/p/w342/pGHbVn6fewqMUZfiEg3HHRaJ5hK.jpg"
     },
     {
       "id": "tmdb-movie-ES-1401459",
@@ -2539,34 +2539,6 @@
       "source": "tmdb",
       "overview": "Peter Parker vive completamente solo, apartado de las personas que más quiere y borrado de sus recuerdos. Dedicado por completo a su labor como Spider-Man, patrulla las calles de Nueva York intentando proteger una ciudad que ya no conoce su verdadera identidad. Sin embargo, el peso de la soledad y la responsabilidad comienza a pasarle factura, provocando una misteriosa transformación física que amenaza su propia vida. Mientras tanto, una inquietante oleada de crímenes anuncia la llegada de un nuevo y peligroso enemigo. Peter deberá enfrentarse a sus propios límites y descubrir hasta dónde está dispuesto a llegar para seguir siendo el héroe que la ciudad necesita.",
       "poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg"
-    },
-    {
-      "id": "tmdb-movie-ES-1499546",
-      "c": "ES",
-      "cat": "movie",
-      "title": "Sucederá esta noche",
-      "plat": "Al cinema",
-      "time": "",
-      "score": 97,
-      "releaseDate": "2026-12-25",
-      "status": "now_playing",
-      "source": "tmdb",
-      "overview": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo.",
-      "poster": "https://image.tmdb.org/t/p/w342/27972Yt9Bp8TBtc37nBw4Szo4JV.jpg"
-    },
-    {
-      "id": "tmdb-movie-ES-1213227",
-      "c": "ES",
-      "cat": "movie",
-      "title": "Tren",
-      "plat": "Al cinema",
-      "time": "",
-      "score": 97,
-      "releaseDate": "2026-12-04",
-      "status": "now_playing",
-      "source": "tmdb",
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w342/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg"
     },
     {
       "id": "tmdb-movie-ES-1286656",
@@ -2751,20 +2723,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg"
     },
     {
-      "id": "tmdb-movie-ES-1777750",
-      "c": "ES",
-      "cat": "movie",
-      "title": "Detective Conan: El caso especial número 30",
-      "plat": "Al cinema",
-      "time": "",
-      "score": 95,
-      "releaseDate": "2026-12-25",
-      "status": "now_playing",
-      "source": "tmdb",
-      "overview": "Mientras el público se entusiasma con la emisión del nuevo billete de 10.000 yenes con el diseño de la «Torre Toto», Conan y la Liga de Detectives Juveniles, junto con el Profesor Agasa, Ran y Sonoko, visitan la fábrica de Nagano de la Oficina de Impresión de Billetes de Japón. Mientras tanto, en el Departamento de Policía Metropolitana, se reúnen el Superintendente Kuroda, Megure, Sato, Takagi y otros miembros de la Primera División de Investigación. Una técnica de tasación de documentos determina que el billete de 10.000 yenes hallado en un caso de asesinato investigado por Sato y Takagi es falso, y se establece una sede para la investigación.",
-      "poster": "https://image.tmdb.org/t/p/w342/pGHbVn6fewqMUZfiEg3HHRaJ5hK.jpg"
-    },
-    {
       "id": "tmdb-movie-ES-1248832",
       "c": "ES",
       "cat": "movie",
@@ -2776,7 +2734,7 @@
       "status": "popular",
       "source": "tmdb",
       "overview": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo.",
-      "poster": "https://image.tmdb.org/t/p/w342/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg"
+      "poster": "https://image.tmdb.org/t/p/w342/1Z3PTyFsZrx1EYjZVK225I3o4sC.jpg"
     },
     {
       "id": "tmdb-movie-ES-1300968",
@@ -2849,6 +2807,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg"
     },
     {
+      "id": "tmdb-movie-ES-1499546",
+      "c": "ES",
+      "cat": "movie",
+      "title": "Sucederá esta noche",
+      "plat": "Al cinema",
+      "time": "",
+      "score": 95,
+      "releaseDate": "2026-12-25",
+      "status": "now_playing",
+      "source": "tmdb",
+      "overview": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo.",
+      "poster": "https://image.tmdb.org/t/p/w342/27972Yt9Bp8TBtc37nBw4Szo4JV.jpg"
+    },
+    {
       "id": "tmdb-movie-ES-1300926",
       "c": "ES",
       "cat": "movie",
@@ -2863,18 +2835,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/sfsPbkzjah7V4Buus5EYmi0b2Hk.jpg"
     },
     {
-      "id": "tmdb-movie-ES-1276521",
+      "id": "tmdb-movie-ES-1301844",
       "c": "ES",
       "cat": "movie",
-      "title": "Charlie el superperro",
+      "title": "Belén",
       "plat": "Al cinema",
       "time": "",
       "score": 94,
-      "releaseDate": "2026-12-11",
+      "releaseDate": "2026-12-25",
       "status": "now_playing",
       "source": "tmdb",
-      "overview": "Charlie es un perro muy especial: curioso, optimista y con una sensibilidad única para entender a quienes le rodean. Aunque a simple vista parece un cachorro normal, Charlie tiene un don extraordinario que le permite vivir aventuras increíbles y cambiar la vida de los demás.",
-      "poster": "https://image.tmdb.org/t/p/w342/4EQZV1gne05R8UT217BBu59WeJr.jpg"
+      "overview": "En la provincia de Tucumán, Argentina, siguen Julieta, una joven acusada de infanticidio, y Soledad Deza, la audaz abogada que lo arriesga todo para asumir su caso altamente controvertido y que sienta precedentes. A medida que se desarrolla el juicio, la difícil situación de Julieta se convierte en un punto álgido en la batalla contra un sistema legal conservador, lo que provoca una oleada de indignación y una creciente ola de solidaridad que trasciende las fronteras.",
+      "poster": "https://image.tmdb.org/t/p/w342/8VexwlZIucUDudwCc4OBHR6Ejxh.jpg"
     },
     {
       "id": "tmdb-movie-ES-1538497",
@@ -2975,32 +2947,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/pWkmxt1VrLNMx0vaXvsTEbKDR8d.jpg"
     },
     {
-      "id": "tmdb-movie-ES-1301844",
+      "id": "tmdb-movie-ES-1276521",
       "c": "ES",
       "cat": "movie",
-      "title": "Belén",
-      "plat": "Al cinema",
-      "time": "",
-      "score": 92,
-      "releaseDate": "2026-12-25",
-      "status": "now_playing",
-      "source": "tmdb",
-      "overview": "En la provincia de Tucumán, Argentina, siguen Julieta, una joven acusada de infanticidio, y Soledad Deza, la audaz abogada que lo arriesga todo para asumir su caso altamente controvertido y que sienta precedentes. A medida que se desarrolla el juicio, la difícil situación de Julieta se convierte en un punto álgido en la batalla contra un sistema legal conservador, lo que provoca una oleada de indignación y una creciente ola de solidaridad que trasciende las fronteras.",
-      "poster": "https://image.tmdb.org/t/p/w342/8VexwlZIucUDudwCc4OBHR6Ejxh.jpg"
-    },
-    {
-      "id": "tmdb-movie-ES-1126097",
-      "c": "ES",
-      "cat": "movie",
-      "title": "Charlie y Harper",
+      "title": "Charlie el superperro",
       "plat": "Al cinema",
       "time": "",
       "score": 92,
       "releaseDate": "2026-12-11",
       "status": "now_playing",
       "source": "tmdb",
-      "overview": "La historia de Harper y Charlie, una joven y un joven que se conocen, dejan sus respectivos hogares e intentan construir una vida juntos en una nueva ciudad. Mientras Harper —decidida y ambiciosa— se esfuerza por forjarse una carrera como chef, y Charlie —brillante pero estancado— lucha por encarrilar su vida, su relación se enfrenta a desafíos cada vez mayores.",
-      "poster": "https://image.tmdb.org/t/p/w342/9Nf8Pluoi1JrT6S0qDsDMndFnlz.jpg"
+      "overview": "Charlie es un perro muy especial: curioso, optimista y con una sensibilidad única para entender a quienes le rodean. Aunque a simple vista parece un cachorro normal, Charlie tiene un don extraordinario que le permite vivir aventuras increíbles y cambiar la vida de los demás.",
+      "poster": "https://image.tmdb.org/t/p/w342/4EQZV1gne05R8UT217BBu59WeJr.jpg"
     },
     {
       "id": "tmdb-movie-ES-1532610",
@@ -3017,32 +2975,32 @@
       "poster": "https://image.tmdb.org/t/p/w342/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg"
     },
     {
-      "id": "tmdb-movie-ES-1421967",
+      "id": "tmdb-movie-ES-1620334",
       "c": "ES",
       "cat": "movie",
-      "title": "Violette: Cambiar el agua de las flores",
-      "plat": "In uscita",
-      "time": "",
-      "score": 92,
-      "releaseDate": "2027-01-15",
-      "status": "upcoming",
-      "source": "tmdb",
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w342/nXCS8xCMx4VRIZV1LAqHqWDdu7E.jpg"
-    },
-    {
-      "id": "tmdb-series-ES-72974",
-      "c": "ES",
-      "cat": "series",
-      "title": "ダウンタウンのガキの使いやあらへんで！",
+      "title": "La venganza",
       "plat": "Streaming",
       "time": "",
-      "score": 99,
-      "releaseDate": "1989-10-03",
+      "score": 92,
+      "releaseDate": "2026-12-23",
       "status": "popular",
       "source": "tmdb",
+      "overview": "Una esposa une fuerzas con la examante de su marido, y la venganza de ambas se convierte en un viaje caótico pero entrañable hacia la amistad y la aceptación de una misma.",
+      "poster": "https://image.tmdb.org/t/p/w342/tZUeXzgnQFtB8aeU87gEspDdQbb.jpg"
+    },
+    {
+      "id": "tmdb-movie-ES-1437703",
+      "c": "ES",
+      "cat": "movie",
+      "title": "Moscas",
+      "plat": "Al cinema",
+      "time": "",
+      "score": 92,
+      "releaseDate": "2026-12-11",
+      "status": "now_playing",
+      "source": "tmdb",
       "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w342/59IPwylg1xLeYigjH9bDauN7MCq.jpg"
+      "poster": "https://image.tmdb.org/t/p/w342/hs9huYKLyKdcI8LJw9DZ8eiW850.jpg"
     },
     {
       "id": "tmdb-series-ES-337372",
@@ -3059,18 +3017,32 @@
       "poster": "https://image.tmdb.org/t/p/w342/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg"
     },
     {
-      "id": "tmdb-series-ES-65733",
+      "id": "tmdb-series-ES-338938",
       "c": "ES",
       "cat": "series",
-      "title": "Doraemon, el gato cósmico",
+      "title": "后会友期",
+      "plat": "Streaming",
+      "time": "",
+      "score": 98,
+      "releaseDate": "2026-10-22",
+      "status": "on_the_air",
+      "source": "tmdb",
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w342/pH1zpLMuagE8wji4kg3SEJ1RB3.jpg"
+    },
+    {
+      "id": "tmdb-series-ES-5920",
+      "c": "ES",
+      "cat": "series",
+      "title": "El mentalista",
       "plat": "Streaming",
       "time": "",
       "score": 97,
-      "releaseDate": "2005-04-22",
-      "status": "on_the_air",
+      "releaseDate": "2008-09-23",
+      "status": "popular",
       "source": "tmdb",
-      "overview": "Doraemon es un gato robot cósmico que viene del futuro, es amigo de Novita, un niño muy despistado y algo torpe, al cual ayudara con sus grandiosos inventos futuristas los cuales saca de su bolsillo mágico, de este modo tratara de evitar los problemas que él ha provocado en el futuro.",
-      "poster": "https://image.tmdb.org/t/p/w342/78jz6L1hy4rwaRHQwPtr7MisYaJ.jpg"
+      "overview": "El mentalista es una serie policiaca americana sobre Patrick Jane, ex médium, que trabaja de asesor para la Oficina de Investigación de California (California Bureau of Investigation), usando su altamente desarrollada capacidad de observación, que anteriormente usaba para \"leer\" mentes.",
+      "poster": "https://image.tmdb.org/t/p/w342/zZEndCRk5mWKw7LB9kAAO4LcgRh.jpg"
     },
     {
       "id": "tmdb-series-ES-224377",
@@ -3085,6 +3057,20 @@
       "source": "tmdb",
       "overview": "Harry Potter no tiene nada de especial, o al menos eso es lo que le dice su tía Petunia. Pero cuando llega una misteriosa carta de admisión en el Colegio Hogwarts de Magia y Hechicería se abre la puerta a un mundo oculto de magia, amistad y aventura. Sin embargo, tras los muros encantados de Hogwarts se esconden oscuros secretos. Harry debe encontrar el coraje para demostrar su valía frente al mago más oscuro de todos.",
       "poster": "https://image.tmdb.org/t/p/w342/lD5kxwP2FjtHxYnEAGkVbCaUFkd.jpg"
+    },
+    {
+      "id": "tmdb-series-ES-33238",
+      "c": "ES",
+      "cat": "series",
+      "title": "Running Man",
+      "plat": "Streaming",
+      "time": "",
+      "score": 97,
+      "releaseDate": "2010-07-11",
+      "status": "on_the_air",
+      "source": "tmdb",
+      "overview": "Running Man es un espectáculo de variedades de Corea del Sur transmitido desde el 11 de julio de 2010 hasta ahora a través de SBS. El programa forma parte de la formación de \"Good Sunday\". El programa fue creado por Jo Hyo-jin, Kim Joo-hyung y Im Hyung-taek.",
+      "poster": "https://image.tmdb.org/t/p/w342/15SMnscZqd7HZ0bzruatOcKUlOV.jpg"
     },
     {
       "id": "tmdb-series-ES-107113",
@@ -3143,6 +3129,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/qn9yYUX73MqHRoivOiq1sAhcdbG.jpg"
     },
     {
+      "id": "tmdb-series-ES-65733",
+      "c": "ES",
+      "cat": "series",
+      "title": "Doraemon, el gato cósmico",
+      "plat": "Streaming",
+      "time": "",
+      "score": 96,
+      "releaseDate": "2005-04-22",
+      "status": "popular",
+      "source": "tmdb",
+      "overview": "Doraemon es un gato robot cósmico que viene del futuro, es amigo de Novita, un niño muy despistado y algo torpe, al cual ayudara con sus grandiosos inventos futuristas los cuales saca de su bolsillo mágico, de este modo tratara de evitar los problemas que él ha provocado en el futuro.",
+      "poster": "https://image.tmdb.org/t/p/w342/78jz6L1hy4rwaRHQwPtr7MisYaJ.jpg"
+    },
+    {
       "id": "tmdb-series-ES-2661",
       "c": "ES",
       "cat": "series",
@@ -3185,46 +3185,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/w57GROjoeTJktLIlINOMYjMJmnZ.jpg"
     },
     {
-      "id": "tmdb-series-ES-33238",
+      "id": "tmdb-series-ES-286160",
       "c": "ES",
       "cat": "series",
-      "title": "Running Man",
+      "title": "美顺与长生",
       "plat": "Streaming",
       "time": "",
       "score": 96,
-      "releaseDate": "2010-07-11",
+      "releaseDate": "2026-12-28",
       "status": "on_the_air",
       "source": "tmdb",
-      "overview": "Running Man es un espectáculo de variedades de Corea del Sur transmitido desde el 11 de julio de 2010 hasta ahora a través de SBS. El programa forma parte de la formación de \"Good Sunday\". El programa fue creado por Jo Hyo-jin, Kim Joo-hyung y Im Hyung-taek.",
-      "poster": "https://image.tmdb.org/t/p/w342/15SMnscZqd7HZ0bzruatOcKUlOV.jpg"
-    },
-    {
-      "id": "tmdb-series-ES-78648",
-      "c": "ES",
-      "cat": "series",
-      "title": "Amazing Saturday: Music Bites",
-      "plat": "Streaming",
-      "time": "",
-      "score": 95,
-      "releaseDate": "2018-04-07",
-      "status": "on_the_air",
-      "source": "tmdb",
-      "overview": "Un grupo de celebridades hambrientas escuchan melodías poppin ', desde éxitos recientes hasta los favoritos de todos los tiempos, para dictar correctamente una parte de la letra. Las canciones pueden sonar familiares, pero la parte que deben dictar no está clara para el oído desnudo, ya que la letra es arrastrada, amortiguada por ritmos fuertes, etc.\n\nSi entienden bien la letra, pueden compartir exquisitos platos regionales. Pero si se equivocan, un comedor profesional se lo traga.",
-      "poster": "https://image.tmdb.org/t/p/w342/pnibkuL74C33GoKLTXAmF4nl3a6.jpg"
-    },
-    {
-      "id": "tmdb-series-ES-57911",
-      "c": "ES",
-      "cat": "series",
-      "title": "Doraemon",
-      "plat": "Streaming",
-      "time": "",
-      "score": 95,
-      "releaseDate": "1979-04-02",
-      "status": "popular",
-      "source": "tmdb",
-      "overview": "Serie de TV (1979-2005). 1787 episodios. Doraemon, un gato azul sin orejas, viene desde el siglo XXII, y en realidad es un gato-robot. Tiene un bolsillo mágico del que puede sacar los más sorprendentes artilugios. Aunque a veces sale mal parado por las travesuras de Nobita, su magia no tiene igual. Pero no está sólo, ya que le acompañan sus amigos. Juntos forman una divertida pandilla.",
-      "poster": "https://image.tmdb.org/t/p/w342/3r7vMGIaYkKmu6Gugc058xfk7gb.jpg"
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w342/sMYSDPQ4WAnXBA0lGMAGFGmwLQ.jpg"
     },
     {
       "id": "tmdb-series-ES-67384",
@@ -3253,6 +3225,20 @@
       "source": "tmdb",
       "overview": "Serie sobre la investigación de crímenes en la ciudad de Nueva York. Policías y jueces son los principales protagonistas.",
       "poster": "https://image.tmdb.org/t/p/w342/mJ2yrGBbL8AO1ruUYCHkmPD1uYR.jpg"
+    },
+    {
+      "id": "tmdb-series-ES-1434",
+      "c": "ES",
+      "cat": "series",
+      "title": "Padre de familia",
+      "plat": "Streaming",
+      "time": "",
+      "score": 95,
+      "releaseDate": "1999-01-31",
+      "status": "popular",
+      "source": "tmdb",
+      "overview": "Los Griffin son una mediocre familia compuesta por Peter y Lois; sus hijos, Meg, Chris, y Stewie; y su antropomórfica mascota canina Brian. Está ambientada en la ciudad ficticia de Quahog, Rhode Island, y gran parte de su humor se exhibe en forma de pequeños cortes que frecuentemente se mofan de la cultura americana.",
+      "poster": "https://image.tmdb.org/t/p/w342/oalgdH3vglKvg1SB4OaMyoJ29sx.jpg"
     },
     {
       "id": "tmdb-series-ES-30623",
@@ -3325,20 +3311,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/lahVy2ZYCDrVc5Rhgj1qqq4WIau.jpg"
     },
     {
-      "id": "tmdb-series-ES-91121",
-      "c": "ES",
-      "cat": "series",
-      "title": "¿Cómo Juegas?",
-      "plat": "Streaming",
-      "time": "",
-      "score": 94,
-      "releaseDate": "2019-07-27",
-      "status": "on_the_air",
-      "source": "tmdb",
-      "overview": "Uno de los mejores MC del país, Yu Jae Seok, a menudo pregunta cómo juegan los demás en sus días libres. Ha llegado al punto de que dice esto por costumbre. Este dicho de él provoca una idea en la cabeza de Kim Tae Ho. Se le ocurre filmar a celebridades en sus días libres con una cámara de relevo. Así que Tae Ho le entrega una cámara pequeña y portátil a Jae Seok de la nada. Tae Ho simplemente deja a Jae Seok solo después de entregarle una cámara.",
-      "poster": "https://image.tmdb.org/t/p/w342/10dL6iCqPIaAoDq1CTBOrOmbsmo.jpg"
-    },
-    {
       "id": "tmdb-series-ES-70672",
       "c": "ES",
       "cat": "series",
@@ -3351,6 +3323,20 @@
       "source": "tmdb",
       "overview": "Las celebridades masculinas juegan a la fantasía como estudiantes de secundaria, dan la bienvenida a estudiantes de transferencia estelar cada semana y participan en batallas de humor ingenioso y payasadas.",
       "poster": "https://image.tmdb.org/t/p/w342/zak7mqMxJGnnWplSdbjDtV7bg2Y.jpg"
+    },
+    {
+      "id": "tmdb-series-ES-130853",
+      "c": "ES",
+      "cat": "series",
+      "title": "Mono malo",
+      "plat": "Streaming",
+      "time": "",
+      "score": 94,
+      "releaseDate": "2024-08-13",
+      "status": "on_the_air",
+      "source": "tmdb",
+      "overview": "Un detective convertido en inspector de restaurantes en el sur de Florida se ve arrastrado a un mundo de codicia y corrupción cuando un turista encuentra un brazo amputado mientras pescaba. Y sí, hay un mono.",
+      "poster": "https://image.tmdb.org/t/p/w342/rE8D4fwfB3elFSSD7gPQzB9fmmE.jpg"
     },
     {
       "id": "tmdb-series-ES-34860",
@@ -3395,27 +3381,13 @@
       "poster": "https://image.tmdb.org/t/p/w342/ovOdOiGr0xHxB8rCwLSXAchCrta.jpg"
     },
     {
-      "id": "tmdb-series-ES-4656",
-      "c": "ES",
-      "cat": "series",
-      "title": "Raw",
-      "plat": "Streaming",
-      "time": "",
-      "score": 93,
-      "releaseDate": "1993-01-11",
-      "status": "on_the_air",
-      "source": "tmdb",
-      "overview": "La innovadora serie de la WWE, con gran cantidad de Superstars, ofrece acción en directo, drama y una condición física inigualable todas las semanas.",
-      "poster": "https://image.tmdb.org/t/p/w342/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg"
-    },
-    {
       "id": "tmdb-series-ES-65270",
       "c": "ES",
       "cat": "series",
       "title": "라디오스타",
       "plat": "Streaming",
       "time": "",
-      "score": 93,
+      "score": 92,
       "releaseDate": "2007-05-30",
       "status": "on_the_air",
       "source": "tmdb",
@@ -3437,6 +3409,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/wsTjWy6NE2s3h0neChr0D92ddwI.jpg"
     },
     {
+      "id": "tmdb-series-ES-22980",
+      "c": "ES",
+      "cat": "series",
+      "title": "Watch What Happens Live with Andy Cohen",
+      "plat": "Streaming",
+      "time": "",
+      "score": 91,
+      "releaseDate": "2009-07-16",
+      "status": "on_the_air",
+      "source": "tmdb",
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w342/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg"
+    },
+    {
       "id": "tmdb-series-ES-18495",
       "c": "ES",
       "cat": "series",
@@ -3451,46 +3437,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/elXJzhz1dM0lO7fK2BfO2pVtC7l.jpg"
     },
     {
-      "id": "tmdb-series-ES-91759",
+      "id": "tmdb-series-ES-11890",
       "c": "ES",
       "cat": "series",
-      "title": "愛·回家之開心速遞",
-      "plat": "Streaming",
-      "time": "",
-      "score": 91,
-      "releaseDate": "2017-02-20",
-      "status": "popular",
-      "source": "tmdb",
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w342/lgD4j9gUGmMckZpWWRJjorWqGVT.jpg"
-    },
-    {
-      "id": "tmdb-series-ES-22980",
-      "c": "ES",
-      "cat": "series",
-      "title": "Watch What Happens Live with Andy Cohen",
+      "title": "Goede Tijden, Slechte Tijden",
       "plat": "Streaming",
       "time": "",
       "score": 90,
-      "releaseDate": "2009-07-16",
+      "releaseDate": "1990-10-01",
       "status": "on_the_air",
       "source": "tmdb",
       "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w342/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg"
-    },
-    {
-      "id": "tmdb-series-ES-15844",
-      "c": "ES",
-      "cat": "series",
-      "title": "真情",
-      "plat": "Streaming",
-      "time": "",
-      "score": 83,
-      "releaseDate": "1995-05-15",
-      "status": "popular",
-      "source": "tmdb",
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w342/fpOAhBePSowxPsRUUT0ov9tMXwc.jpg"
+      "poster": "https://image.tmdb.org/t/p/w342/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg"
     },
     {
       "id": "tmdb-movie-EN-1003596",
@@ -3507,18 +3465,32 @@
       "poster": "https://image.tmdb.org/t/p/w342/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg"
     },
     {
-      "id": "tmdb-movie-EN-1514026",
+      "id": "tmdb-movie-EN-848700",
       "c": "EN",
       "cat": "movie",
-      "title": "Buddy",
+      "title": "Minotaur",
       "plat": "Al cinema",
       "time": "",
       "score": 100,
       "releaseDate": "2026-11-27",
       "status": "now_playing",
       "source": "tmdb",
-      "overview": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
-      "poster": "https://image.tmdb.org/t/p/w342/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg"
+      "overview": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
+      "poster": "https://image.tmdb.org/t/p/w342/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg"
+    },
+    {
+      "id": "tmdb-movie-EN-1437981",
+      "c": "EN",
+      "cat": "movie",
+      "title": "Coward",
+      "plat": "Al cinema",
+      "time": "",
+      "score": 99,
+      "releaseDate": "2026-12-09",
+      "status": "now_playing",
+      "source": "tmdb",
+      "overview": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
+      "poster": "https://image.tmdb.org/t/p/w342/jhBDAdVy7qPglzcBsPDMJXQ9Cls.jpg"
     },
     {
       "id": "tmdb-movie-EN-1170608",
@@ -3535,34 +3507,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg"
     },
     {
-      "id": "tmdb-movie-EN-1619638",
-      "c": "EN",
-      "cat": "movie",
-      "title": "Idupu Kayitham",
-      "plat": "Al cinema",
-      "time": "",
-      "score": 99,
-      "releaseDate": "2026-12-10",
-      "status": "now_playing",
-      "source": "tmdb",
-      "overview": "Seenu and Srilatha's arranged marriage in a Telangana village blossoms into love, until misunderstandings push them towards an Idupu Kayitham, the divorce paper.",
-      "poster": "https://image.tmdb.org/t/p/w342/obRjpzvsDQFgYrlOh9H1cpl5RKT.jpg"
-    },
-    {
-      "id": "tmdb-movie-EN-1318314",
-      "c": "EN",
-      "cat": "movie",
-      "title": "Irandu Vaanam",
-      "plat": "Al cinema",
-      "time": "",
-      "score": 99,
-      "releaseDate": "2027-01-01",
-      "status": "now_playing",
-      "source": "tmdb",
-      "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
-      "poster": "https://image.tmdb.org/t/p/w342/fXf4b9SjouZN3g3IQB4D6teh8Z8.jpg"
-    },
-    {
       "id": "tmdb-movie-EN-1260649",
       "c": "EN",
       "cat": "movie",
@@ -3577,18 +3521,32 @@
       "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg"
     },
     {
-      "id": "tmdb-movie-EN-848700",
+      "id": "tmdb-movie-EN-1408207",
       "c": "EN",
       "cat": "movie",
-      "title": "Minotaur",
+      "title": "Zero A.D.: The Birth of Christ",
       "plat": "Al cinema",
       "time": "",
       "score": 99,
-      "releaseDate": "2026-11-27",
+      "releaseDate": "2027-01-01",
       "status": "now_playing",
       "source": "tmdb",
-      "overview": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
-      "poster": "https://image.tmdb.org/t/p/w342/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg"
+      "overview": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
+      "poster": "https://image.tmdb.org/t/p/w342/dUeEofJFpp04OjRr2hatZGCFrlR.jpg"
+    },
+    {
+      "id": "tmdb-movie-EN-1504729",
+      "c": "EN",
+      "cat": "movie",
+      "title": "Athimanoharam",
+      "plat": "Al cinema",
+      "time": "",
+      "score": 98,
+      "releaseDate": "2026-12-24",
+      "status": "now_playing",
+      "source": "tmdb",
+      "overview": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
+      "poster": "https://image.tmdb.org/t/p/w342/7pu7DK7X1RxwimDee5dNPB2TMrV.jpg"
     },
     {
       "id": "tmdb-movie-EN-1585239",
@@ -3605,34 +3563,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg"
     },
     {
-      "id": "tmdb-movie-EN-1437981",
-      "c": "EN",
-      "cat": "movie",
-      "title": "Coward",
-      "plat": "Al cinema",
-      "time": "",
-      "score": 98,
-      "releaseDate": "2026-12-09",
-      "status": "now_playing",
-      "source": "tmdb",
-      "overview": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
-      "poster": "https://image.tmdb.org/t/p/w342/jhBDAdVy7qPglzcBsPDMJXQ9Cls.jpg"
-    },
-    {
-      "id": "tmdb-movie-EN-1747216",
-      "c": "EN",
-      "cat": "movie",
-      "title": "Renoir & Love",
-      "plat": "In uscita",
-      "time": "",
-      "score": 98,
-      "releaseDate": "2027-01-19",
-      "status": "upcoming",
-      "source": "tmdb",
-      "overview": "Pierre-Auguste Renoir is one of the world’s favourite artists, a founding member of the Impressionist movement and a constantly evolving artist. With exclusive access to the National Gallery’s new exciting show of the same name (3 October 2026 – 31 January 2027), Exhibition on Screen will bring Renoir’s world class works to cinema audiences. Be transported back to a Parisian summer of love through the eyes of a true visionary. An unmissable opportunity to fall in love with Renoir this winter.",
-      "poster": "https://image.tmdb.org/t/p/w342/50h9zwCwzrTgnaHJ1GZwT5UyuMV.jpg"
-    },
-    {
       "id": "tmdb-movie-EN-1457866",
       "c": "EN",
       "cat": "movie",
@@ -3647,18 +3577,32 @@
       "poster": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
     },
     {
-      "id": "tmdb-movie-EN-1504729",
+      "id": "tmdb-movie-EN-1462448",
       "c": "EN",
       "cat": "movie",
-      "title": "Athimanoharam",
+      "title": "Touché",
+      "plat": "In uscita",
+      "time": "",
+      "score": 98,
+      "releaseDate": "2027-01-15",
+      "status": "upcoming",
+      "source": "tmdb",
+      "overview": "A young British South Asian Sikh woman decides to turn her life around by entering the world of fencing.",
+      "poster": "https://image.tmdb.org/t/p/w342/mjmrbvckfGBiPYLNmecjqxpcXpO.jpg"
+    },
+    {
+      "id": "tmdb-movie-EN-1713050",
+      "c": "EN",
+      "cat": "movie",
+      "title": "Alias Rukmini",
       "plat": "Al cinema",
       "time": "",
       "score": 97,
-      "releaseDate": "2026-12-24",
+      "releaseDate": "2026-12-03",
       "status": "now_playing",
       "source": "tmdb",
-      "overview": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
-      "poster": "https://image.tmdb.org/t/p/w342/7pu7DK7X1RxwimDee5dNPB2TMrV.jpg"
+      "overview": "Krishna writes edgy and raunchy books under his wife Rukmini's name as a pseudonym, concealing his identity as the true author behind the provocative novels.",
+      "poster": "https://image.tmdb.org/t/p/w342/eFTRw95lgDGbf5nUvcCUamXhkRI.jpg"
     },
     {
       "id": "tmdb-movie-EN-1562642",
@@ -3675,6 +3619,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg"
     },
     {
+      "id": "tmdb-movie-EN-1619638",
+      "c": "EN",
+      "cat": "movie",
+      "title": "Idupu Kayitham",
+      "plat": "Al cinema",
+      "time": "",
+      "score": 97,
+      "releaseDate": "2026-12-10",
+      "status": "now_playing",
+      "source": "tmdb",
+      "overview": "Seenu and Srilatha's arranged marriage in a Telangana village blossoms into love, until misunderstandings push them towards an Idupu Kayitham, the divorce paper.",
+      "poster": "https://image.tmdb.org/t/p/w342/obRjpzvsDQFgYrlOh9H1cpl5RKT.jpg"
+    },
+    {
       "id": "tmdb-movie-EN-1532610",
       "c": "EN",
       "cat": "movie",
@@ -3689,6 +3647,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/aZECpoGsveEXtxogaz0GMiyVB6n.jpg"
     },
     {
+      "id": "tmdb-movie-EN-1318314",
+      "c": "EN",
+      "cat": "movie",
+      "title": "Irandu Vaanam",
+      "plat": "Al cinema",
+      "time": "",
+      "score": 97,
+      "releaseDate": "2027-01-01",
+      "status": "now_playing",
+      "source": "tmdb",
+      "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
+      "poster": "https://image.tmdb.org/t/p/w342/yebcpkAmZBU2m9JpFUkPwPatgWe.jpg"
+    },
+    {
       "id": "tmdb-movie-EN-1145110",
       "c": "EN",
       "cat": "movie",
@@ -3701,20 +3673,6 @@
       "source": "tmdb",
       "overview": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting loyalties.",
       "poster": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg"
-    },
-    {
-      "id": "tmdb-movie-EN-1284046",
-      "c": "EN",
-      "cat": "movie",
-      "title": "Onslaught",
-      "plat": "Al cinema",
-      "time": "",
-      "score": 97,
-      "releaseDate": "2026-12-11",
-      "status": "now_playing",
-      "source": "tmdb",
-      "overview": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
-      "poster": "https://image.tmdb.org/t/p/w342/eAs7G3yFaULpfwfVdGvPo5HmFJS.jpg"
     },
     {
       "id": "tmdb-movie-EN-687163",
@@ -3773,18 +3731,32 @@
       "poster": "https://image.tmdb.org/t/p/w342/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg"
     },
     {
-      "id": "tmdb-movie-EN-1462448",
+      "id": "tmdb-movie-EN-1660564",
       "c": "EN",
       "cat": "movie",
-      "title": "Touché",
+      "title": "The Gelina of Ribnovo",
       "plat": "In uscita",
       "time": "",
       "score": 97,
-      "releaseDate": "2027-01-15",
+      "releaseDate": "2027-01-24",
       "status": "upcoming",
       "source": "tmdb",
-      "overview": "A young British South Asian Sikh woman decides to turn her life around by entering the world of fencing.",
-      "poster": "https://image.tmdb.org/t/p/w342/mjmrbvckfGBiPYLNmecjqxpcXpO.jpg"
+      "overview": "A traditional Pomak wedding in the remote village of Ribnovo, centering on the centuries-old Gelina custom, unique to the village. The 3 day weddings involve an array of customs and preparations that unfold in the village, revealing a wedding that is not a single event but a collective act shaped by history, faith, and return.",
+      "poster": "https://image.tmdb.org/t/p/w342/cVHelyL55OYJASwvDmwWOu9AOmf.jpg"
+    },
+    {
+      "id": "tmdb-movie-EN-1492198",
+      "c": "EN",
+      "cat": "movie",
+      "title": "Artificial",
+      "plat": "In uscita",
+      "time": "",
+      "score": 96,
+      "releaseDate": "2027-01-22",
+      "status": "upcoming",
+      "source": "tmdb",
+      "overview": "When brilliant computer scientist Ilya Sutskever makes an historic breakthrough, he partners with Bay Area tech entrepreneur Sam Altman, which kicks off an AI arms race.",
+      "poster": "https://image.tmdb.org/t/p/w342/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg"
     },
     {
       "id": "tmdb-movie-EN-1452168",
@@ -3871,34 +3843,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg"
     },
     {
-      "id": "tmdb-movie-EN-1440769",
-      "c": "EN",
-      "cat": "movie",
-      "title": "The Beekeeper 2",
-      "plat": "In uscita",
-      "time": "",
-      "score": 96,
-      "releaseDate": "2027-01-15",
-      "status": "upcoming",
-      "source": "tmdb",
-      "overview": "Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
-      "poster": "https://image.tmdb.org/t/p/w342/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg"
-    },
-    {
-      "id": "tmdb-movie-EN-1660564",
-      "c": "EN",
-      "cat": "movie",
-      "title": "The Gelina of Ribnovo",
-      "plat": "In uscita",
-      "time": "",
-      "score": 96,
-      "releaseDate": "2027-01-24",
-      "status": "upcoming",
-      "source": "tmdb",
-      "overview": "A traditional Pomak wedding in the remote village of Ribnovo, centering on the centuries-old Gelina custom, unique to the village. The 3 day weddings involve an array of customs and preparations that unfold in the village, revealing a wedding that is not a single event but a collective act shaped by history, faith, and return.",
-      "poster": "https://image.tmdb.org/t/p/w342/cVHelyL55OYJASwvDmwWOu9AOmf.jpg"
-    },
-    {
       "id": "tmdb-movie-EN-1368337",
       "c": "EN",
       "cat": "movie",
@@ -3925,20 +3869,6 @@
       "source": "tmdb",
       "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
       "poster": "https://image.tmdb.org/t/p/w342/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg"
-    },
-    {
-      "id": "tmdb-movie-EN-1492198",
-      "c": "EN",
-      "cat": "movie",
-      "title": "Artificial",
-      "plat": "In uscita",
-      "time": "",
-      "score": 95,
-      "releaseDate": "2027-01-22",
-      "status": "upcoming",
-      "source": "tmdb",
-      "overview": "When a brilliant computer scientist makes an historic breakthrough, he partners with tech entrepreneur Sam Altman, which kicks off an AI arms race.",
-      "poster": "https://image.tmdb.org/t/p/w342/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg"
     },
     {
       "id": "tmdb-movie-EN-621304",
@@ -4011,6 +3941,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg"
     },
     {
+      "id": "tmdb-movie-EN-1440769",
+      "c": "EN",
+      "cat": "movie",
+      "title": "The Beekeeper 2",
+      "plat": "In uscita",
+      "time": "",
+      "score": 95,
+      "releaseDate": "2027-01-15",
+      "status": "upcoming",
+      "source": "tmdb",
+      "overview": "Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
+      "poster": "https://image.tmdb.org/t/p/w342/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg"
+    },
+    {
       "id": "tmdb-movie-EN-1300968",
       "c": "EN",
       "cat": "movie",
@@ -4053,18 +3997,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/3WtMvpa21veH78hTvXATpuyA2N.jpg"
     },
     {
-      "id": "tmdb-movie-EN-1704200",
+      "id": "tmdb-movie-EN-1284046",
       "c": "EN",
       "cat": "movie",
-      "title": "Hail Mary",
+      "title": "Onslaught",
       "plat": "Al cinema",
       "time": "",
       "score": 94,
-      "releaseDate": "2026-11-27",
+      "releaseDate": "2026-12-11",
       "status": "now_playing",
       "source": "tmdb",
-      "overview": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
-      "poster": "https://image.tmdb.org/t/p/w342/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg"
+      "overview": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
+      "poster": "https://image.tmdb.org/t/p/w342/eAs7G3yFaULpfwfVdGvPo5HmFJS.jpg"
     },
     {
       "id": "tmdb-movie-EN-1520592",
@@ -4095,18 +4039,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg"
     },
     {
-      "id": "tmdb-movie-EN-1489396",
+      "id": "tmdb-movie-EN-1704200",
       "c": "EN",
       "cat": "movie",
-      "title": "Eetha",
+      "title": "Hail Mary",
       "plat": "Al cinema",
       "time": "",
       "score": 93,
-      "releaseDate": "2026-12-04",
+      "releaseDate": "2026-11-27",
       "status": "now_playing",
       "source": "tmdb",
-      "overview": "Vithabai Narayangaonkar, a renowned Marathi Tamasha and Lavani performer rises from humble beginnings to become one of Maharashtra's most celebrated folk theatre artists.",
-      "poster": "https://image.tmdb.org/t/p/w342/fWyiD2s9bxwbpEv18FRDNNwStp4.jpg"
+      "overview": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
+      "poster": "https://image.tmdb.org/t/p/w342/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg"
     },
     {
       "id": "tmdb-movie-EN-1591675",
@@ -4123,6 +4067,34 @@
       "poster": "https://image.tmdb.org/t/p/w342/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg"
     },
     {
+      "id": "tmdb-movie-EN-1489396",
+      "c": "EN",
+      "cat": "movie",
+      "title": "Eetha",
+      "plat": "Al cinema",
+      "time": "",
+      "score": 92,
+      "releaseDate": "2026-12-04",
+      "status": "now_playing",
+      "source": "tmdb",
+      "overview": "Vithabai Narayangaonkar, a renowned Marathi Tamasha and Lavani performer rises from humble beginnings to become one of Maharashtra's most celebrated folk theatre artists.",
+      "poster": "https://image.tmdb.org/t/p/w342/fWyiD2s9bxwbpEv18FRDNNwStp4.jpg"
+    },
+    {
+      "id": "tmdb-movie-EN-1538497",
+      "c": "EN",
+      "cat": "movie",
+      "title": "Hexed",
+      "plat": "Al cinema",
+      "time": "",
+      "score": 92,
+      "releaseDate": "2026-11-27",
+      "status": "now_playing",
+      "source": "tmdb",
+      "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+      "poster": "https://image.tmdb.org/t/p/w342/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg"
+    },
+    {
       "id": "tmdb-movie-EN-1096228",
       "c": "EN",
       "cat": "movie",
@@ -4135,20 +4107,6 @@
       "source": "tmdb",
       "overview": "An incisive look behind the legend of Elon Musk, the world's most heralded \"inventor-entrepreneur\" who has enormous influence on the world in which we all live.",
       "poster": "https://image.tmdb.org/t/p/w342/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg"
-    },
-    {
-      "id": "tmdb-movie-EN-1380163",
-      "c": "EN",
-      "cat": "movie",
-      "title": "Pendulum",
-      "plat": "Al cinema",
-      "time": "",
-      "score": 92,
-      "releaseDate": "2027-01-01",
-      "status": "now_playing",
-      "source": "tmdb",
-      "overview": "After a shared tragedy, married couple Patrick and Abigail travel to a secluded new-age retreat in New Mexico for healing. As Abigail leans deeper into the teachings of enigmatic group leader Ella-Rose, Patrick's paranoia mounts over whether they're dealing with a cult—or his own unraveling grip on reality.",
-      "poster": "https://image.tmdb.org/t/p/w342/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg"
     },
     {
       "id": "tmdb-movie-EN-822653",
@@ -4165,6 +4123,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/g4kCd4rMuN7G3VQQDUT6mLbrBqQ.jpg"
     },
     {
+      "id": "tmdb-movie-EN-1620334",
+      "c": "EN",
+      "cat": "movie",
+      "title": "Revenge",
+      "plat": "Streaming",
+      "time": "",
+      "score": 92,
+      "releaseDate": "2026-12-23",
+      "status": "popular",
+      "source": "tmdb",
+      "overview": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance.",
+      "poster": "https://image.tmdb.org/t/p/w342/gZr9x7N980CwcOrTYyY90Y8vokf.jpg"
+    },
+    {
       "id": "tmdb-movie-EN-1300926",
       "c": "EN",
       "cat": "movie",
@@ -4177,34 +4149,6 @@
       "source": "tmdb",
       "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
       "poster": "https://image.tmdb.org/t/p/w342/xyml31x5gu23tOMIFJ43XO4aTD6.jpg"
-    },
-    {
-      "id": "tmdb-movie-EN-1117898",
-      "c": "EN",
-      "cat": "movie",
-      "title": "The Cat in the Hat",
-      "plat": "Al cinema",
-      "time": "",
-      "score": 92,
-      "releaseDate": "2026-12-04",
-      "status": "now_playing",
-      "source": "tmdb",
-      "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
-      "poster": "https://image.tmdb.org/t/p/w342/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg"
-    },
-    {
-      "id": "tmdb-series-EN-72974",
-      "c": "EN",
-      "cat": "series",
-      "title": "Downtown no Gaki no Tsukai ya Arahende!!",
-      "plat": "Streaming",
-      "time": "",
-      "score": 99,
-      "releaseDate": "1989-10-03",
-      "status": "popular",
-      "source": "tmdb",
-      "overview": "A Japanese variety show hosted by popular Japanese owarai duo, Downtown, with comedian Hōsei Tsukitei (formerly known as Hōsei Yamasaki) and owarai duo Cocorico co-hosting.",
-      "poster": "https://image.tmdb.org/t/p/w342/59IPwylg1xLeYigjH9bDauN7MCq.jpg"
     },
     {
       "id": "tmdb-series-EN-337372",
@@ -4221,6 +4165,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg"
     },
     {
+      "id": "tmdb-series-EN-338938",
+      "c": "EN",
+      "cat": "series",
+      "title": "I Miss You",
+      "plat": "Streaming",
+      "time": "",
+      "score": 98,
+      "releaseDate": "2026-10-22",
+      "status": "on_the_air",
+      "source": "tmdb",
+      "overview": "Reunited long-time friends travel together through extreme landscapes, exploring life and rediscovering true friendship.",
+      "poster": "https://image.tmdb.org/t/p/w342/pH1zpLMuagE8wji4kg3SEJ1RB3.jpg"
+    },
+    {
       "id": "tmdb-series-EN-9537",
       "c": "EN",
       "cat": "series",
@@ -4233,20 +4191,6 @@
       "source": "tmdb",
       "overview": "A light hearted comedy based on the about the daily life of a \"normal\" Japanese family. The Tachibana family consists of a housewife mom, a salary-man dad, and teenager Mikan and Yuzuhiko.",
       "poster": "https://image.tmdb.org/t/p/w342/bQCZvbyTJFWt3majCn37ykJBpIf.jpg"
-    },
-    {
-      "id": "tmdb-series-EN-65733",
-      "c": "EN",
-      "cat": "series",
-      "title": "Doraemon",
-      "plat": "Streaming",
-      "time": "",
-      "score": 97,
-      "releaseDate": "2005-04-22",
-      "status": "on_the_air",
-      "source": "tmdb",
-      "overview": "Robotic cat Doraemon is sent back in time from the 22nd century to protect 10-year-old Noby, a lazy and uncoordinated boy who is destined to have a tragic future. Doraemon can create secret gadgets from a pocket on his stomach, but they usually cause more bad than good because of Noby's propensity to misuse them.",
-      "poster": "https://image.tmdb.org/t/p/w342/9ZN1P32SHviL3SV51qLivxycvcx.jpg"
     },
     {
       "id": "tmdb-series-EN-224377",
@@ -4277,6 +4221,34 @@
       "poster": "https://image.tmdb.org/t/p/w342/tvdmO28R440JQVdThrNPrOl5vBm.jpg"
     },
     {
+      "id": "tmdb-series-EN-33238",
+      "c": "EN",
+      "cat": "series",
+      "title": "Running Man",
+      "plat": "Streaming",
+      "time": "",
+      "score": 97,
+      "releaseDate": "2010-07-11",
+      "status": "on_the_air",
+      "source": "tmdb",
+      "overview": "These days, as variety shows are gradually disappearing, this is one of Korea’s representative variety shows that has been responsible for Sunday evenings for over 10 years. This program features numerous stars and members going around various places, playing games, and completing missions. In particular, among the many fun elements of variety shows, this one focuses solely on laughter.\n\nOpen your eyes! Big fun is coming in!\n\nOpen your mouth! Big laughter is coming in!\n\nOpen your heart! Useful lessons are coming in!",
+      "poster": "https://image.tmdb.org/t/p/w342/2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg"
+    },
+    {
+      "id": "tmdb-series-EN-5920",
+      "c": "EN",
+      "cat": "series",
+      "title": "The Mentalist",
+      "plat": "Streaming",
+      "time": "",
+      "score": 97,
+      "releaseDate": "2008-09-23",
+      "status": "popular",
+      "source": "tmdb",
+      "overview": "Patrick Jane, a former celebrity psychic medium, uses his razor sharp skills of observation and expertise at \"reading\" people to solve serious crimes with the California Bureau of Investigation.",
+      "poster": "https://image.tmdb.org/t/p/w342/k0kMdO52LpC5JWgd0uWEH7gqcCe.jpg"
+    },
+    {
       "id": "tmdb-series-EN-79744",
       "c": "EN",
       "cat": "series",
@@ -4289,6 +4261,20 @@
       "source": "tmdb",
       "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
       "poster": "https://image.tmdb.org/t/p/w342/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg"
+    },
+    {
+      "id": "tmdb-series-EN-65733",
+      "c": "EN",
+      "cat": "series",
+      "title": "Doraemon",
+      "plat": "Streaming",
+      "time": "",
+      "score": 96,
+      "releaseDate": "2005-04-22",
+      "status": "popular",
+      "source": "tmdb",
+      "overview": "Robotic cat Doraemon is sent back in time from the 22nd century to protect 10-year-old Noby, a lazy and uncoordinated boy who is destined to have a tragic future. Doraemon can create secret gadgets from a pocket on his stomach, but they usually cause more bad than good because of Noby's propensity to misuse them.",
+      "poster": "https://image.tmdb.org/t/p/w342/9ZN1P32SHviL3SV51qLivxycvcx.jpg"
     },
     {
       "id": "tmdb-series-EN-1416",
@@ -4347,18 +4333,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/6SltxNQn0MR4PfimSAU07APqgvx.jpg"
     },
     {
-      "id": "tmdb-series-EN-33238",
+      "id": "tmdb-series-EN-286160",
       "c": "EN",
       "cat": "series",
-      "title": "Running Man",
+      "title": "Whispers of Time",
       "plat": "Streaming",
       "time": "",
       "score": 96,
-      "releaseDate": "2010-07-11",
+      "releaseDate": "2026-12-28",
       "status": "on_the_air",
       "source": "tmdb",
-      "overview": "These days, as variety shows are gradually disappearing, this is one of Korea’s representative variety shows that has been responsible for Sunday evenings for over 10 years. This program features numerous stars and members going around various places, playing games, and completing missions. In particular, among the many fun elements of variety shows, this one focuses solely on laughter.\n\nOpen your eyes! Big fun is coming in!\n\nOpen your mouth! Big laughter is coming in!\n\nOpen your heart! Useful lessons are coming in!",
-      "poster": "https://image.tmdb.org/t/p/w342/2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg"
+      "overview": "In 1978 China, a boy struck by a rusted sickle, leaving him mentally impaired, grows up to share a decades-long journey with a compassionate woman, defying hardships and inspiring others to rediscover life’s meaning.",
+      "poster": "https://image.tmdb.org/t/p/w342/sMYSDPQ4WAnXBA0lGMAGFGmwLQ.jpg"
     },
     {
       "id": "tmdb-series-EN-40663",
@@ -4373,20 +4359,6 @@
       "source": "tmdb",
       "overview": "Detective Ukyo Sugishita confronts crime on the basis of his own convictions. He has a partner that works for him in the Special Task Unit. For the first 7 seasons, Ukyo’s first partner is Kaoru Kameyama. He is a good-natured, hot-tempered, straightforward and somewhat scattered detective. Beginning in Season 8, Takeru Kanbe replaces Kameyama. Contrary to his predecessor, Takeru is a lanky, cool, conceited and confident detective. From Season 11 to Season 13, Ukyo’s partner is a young detective Toru Kai. Toru is a son of Deputy Director-General of The National Police Agency. But he became a detective by his own effort. And starting with Season 14, Ukyo’s current partner is Wataru Kaburagi, an elite bureaucrat who came to the Metropolitan Police Department on temporary assignment. As the first partner without any career of a police officer, he will face challenging cases together with Ukyo.",
       "poster": "https://image.tmdb.org/t/p/w342/8u8rCCeuBufMQ1VlGX0lruhDaPR.jpg"
-    },
-    {
-      "id": "tmdb-series-EN-78648",
-      "c": "EN",
-      "cat": "series",
-      "title": "Amazing Saturday",
-      "plat": "Streaming",
-      "time": "",
-      "score": 95,
-      "releaseDate": "2018-04-07",
-      "status": "on_the_air",
-      "source": "tmdb",
-      "overview": "A group of hungry celebrities listen to poppin’ tunes, from recent hits to all-time-favorites, to correctly dictate a part of the lyrics.\n\nThe songs may sound familiar, but the part they must dictate are unclear to the naked ear, as the lyrics are slurred, muffled by strong beats, etc.\n\nIf they get the lyrics right, they get to share exquisite regional dishes. But if they get them wrong, a professional eater gobbles it up instead.",
-      "poster": "https://image.tmdb.org/t/p/w342/nEwybsfZBSPjcZamPpKDTaTI5g.jpg"
     },
     {
       "id": "tmdb-series-EN-57775",
@@ -4417,18 +4389,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/zg19Paur3lVVSh8J4LJVO1wgBIg.jpg"
     },
     {
-      "id": "tmdb-series-EN-57911",
+      "id": "tmdb-series-EN-1434",
       "c": "EN",
       "cat": "series",
-      "title": "Doraemon",
+      "title": "Family Guy",
       "plat": "Streaming",
       "time": "",
       "score": 95,
-      "releaseDate": "1979-04-02",
+      "releaseDate": "1999-01-31",
       "status": "popular",
       "source": "tmdb",
-      "overview": "Doraemon is an anime TV series created by Fujiko F. Fujio and based on the manga series of the same name. This anime is the much more successful successor of the 1973 anime.",
-      "poster": "https://image.tmdb.org/t/p/w342/bHMqPDsW7Lb71CVHXq4PuEvQ4NY.jpg"
+      "overview": "Sick, twisted, politically incorrect and Freakin' Sweet animated series featuring the adventures of the dysfunctional Griffin family. Bumbling Peter and long-suffering Lois have three kids. Stewie (a brilliant but sadistic baby bent on killing his mother and taking over the world), Meg (the oldest, and is the most unpopular girl in town) and Chris (the middle kid, he's not very bright but has a passion for movies). The final member of the family is Brian - a talking dog and much more than a pet, he keeps Stewie in check whilst sipping Martinis and sorting through his own life issues.",
+      "poster": "https://image.tmdb.org/t/p/w342/3PFsEuAiyLkWsP4GG6dIV37Q6gu.jpg"
     },
     {
       "id": "tmdb-series-EN-67384",
@@ -4487,6 +4459,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/fgeWRIiigNHLxy3qEzM0HqNcFHT.jpg"
     },
     {
+      "id": "tmdb-series-EN-130853",
+      "c": "EN",
+      "cat": "series",
+      "title": "Bad Monkey",
+      "plat": "Streaming",
+      "time": "",
+      "score": 94,
+      "releaseDate": "2024-08-13",
+      "status": "on_the_air",
+      "source": "tmdb",
+      "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+      "poster": "https://image.tmdb.org/t/p/w342/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg"
+    },
+    {
       "id": "tmdb-series-EN-65282",
       "c": "EN",
       "cat": "series",
@@ -4499,20 +4485,6 @@
       "source": "tmdb",
       "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
       "poster": "https://image.tmdb.org/t/p/w342/1hqGagr94soBq70Lq7tPHvNmmxy.jpg"
-    },
-    {
-      "id": "tmdb-series-EN-91121",
-      "c": "EN",
-      "cat": "series",
-      "title": "How Do You Play?",
-      "plat": "Streaming",
-      "time": "",
-      "score": 94,
-      "releaseDate": "2019-07-27",
-      "status": "on_the_air",
-      "source": "tmdb",
-      "overview": "Yoo Jae-suk reunites the producing team of Infinite Challenge and presents you How Do You Play? The Indefinitely expanding YOONIVERSE, based on Yoo's blood, sweat, and tears, will entertain viewers at home. Let's follow Yoo and his friends' new projects every week.",
-      "poster": "https://image.tmdb.org/t/p/w342/dJd8LFodX9831AeRD3CzWklYcS5.jpg"
     },
     {
       "id": "tmdb-series-EN-70672",
@@ -4557,34 +4529,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/ovOdOiGr0xHxB8rCwLSXAchCrta.jpg"
     },
     {
-      "id": "tmdb-series-EN-65270",
-      "c": "EN",
-      "cat": "series",
-      "title": "Radio Star",
-      "plat": "Streaming",
-      "time": "",
-      "score": 93,
-      "releaseDate": "2007-05-30",
-      "status": "on_the_air",
-      "source": "tmdb",
-      "overview": "“Radio Star” is a South Korean music talk show where the guests and hosts talk openly and intimately about their lives, their pasts and their work. It is part of Munhwa Broadcasting Corporation's \"Golden Fishery\" programming block.",
-      "poster": "https://image.tmdb.org/t/p/w342/uRUZDsvUfIP3JUEgOC8ReBlQQUU.jpg"
-    },
-    {
-      "id": "tmdb-series-EN-4656",
-      "c": "EN",
-      "cat": "series",
-      "title": "Raw",
-      "plat": "Streaming",
-      "time": "",
-      "score": 93,
-      "releaseDate": "1993-01-11",
-      "status": "on_the_air",
-      "source": "tmdb",
-      "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
-      "poster": "https://image.tmdb.org/t/p/w342/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg"
-    },
-    {
       "id": "tmdb-series-EN-154770",
       "c": "EN",
       "cat": "series",
@@ -4599,18 +4543,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/wsTjWy6NE2s3h0neChr0D92ddwI.jpg"
     },
     {
-      "id": "tmdb-series-EN-91759",
+      "id": "tmdb-series-EN-65270",
       "c": "EN",
       "cat": "series",
-      "title": "Come Home Love: Lo and Behold",
+      "title": "Radio Star",
       "plat": "Streaming",
       "time": "",
-      "score": 91,
-      "releaseDate": "2017-02-20",
-      "status": "popular",
+      "score": 92,
+      "releaseDate": "2007-05-30",
+      "status": "on_the_air",
       "source": "tmdb",
-      "overview": "Hung Sue Gan starting from the bottom, established his own logistics company, which is now running smoothly. His only concern now are his three daughters. His eldest daughter has immigrated overseas. His second daughter Hung Yeuk Shui has reached the marriageable age, but has no hopes for marriage anytime soon. She is constantly bickering with her younger sister Hung Sum Yue, who is an honour student, over trivial matters, causing their father to not know whether to laugh or cry. Hung Sue Yan, Hung Sue Gan's brother, moves in with the family, temporarily ending his life as a nomadic photographer. He joins Hung Yeuk Shui's company and encounters Ko Pak Fei, the director of an online shop. The two appear to be former lovers, making for lots of laughter. Since Hung Sue Yan moved in, a series of strange events have occurred in the family. Upon investigation, the source is traced to Lung Ging Fung, a promising young man who is the son of department store mogul Lung Gam Wai.",
-      "poster": "https://image.tmdb.org/t/p/w342/lgD4j9gUGmMckZpWWRJjorWqGVT.jpg"
+      "overview": "“Radio Star” is a South Korean music talk show where the guests and hosts talk openly and intimately about their lives, their pasts and their work. It is part of Munhwa Broadcasting Corporation's \"Golden Fishery\" programming block.",
+      "poster": "https://image.tmdb.org/t/p/w342/uRUZDsvUfIP3JUEgOC8ReBlQQUU.jpg"
     },
     {
       "id": "tmdb-series-EN-18495",
@@ -4627,6 +4571,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/elXJzhz1dM0lO7fK2BfO2pVtC7l.jpg"
     },
     {
+      "id": "tmdb-series-EN-11890",
+      "c": "EN",
+      "cat": "series",
+      "title": "Goede Tijden, Slechte Tijden",
+      "plat": "Streaming",
+      "time": "",
+      "score": 90,
+      "releaseDate": "1990-10-01",
+      "status": "on_the_air",
+      "source": "tmdb",
+      "overview": "Goede tijden, slechte tijden, also known as GTST, is the longest-running Dutch soap opera,  revolving around the lives of the families Alberts, Sanders, De Jong, Van Houten and Bouwhuis. It all takes place in the fictional town of Meerdijk.",
+      "poster": "https://image.tmdb.org/t/p/w342/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg"
+    },
+    {
       "id": "tmdb-series-EN-22980",
       "c": "EN",
       "cat": "series",
@@ -4639,20 +4597,6 @@
       "source": "tmdb",
       "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
       "poster": "https://image.tmdb.org/t/p/w342/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg"
-    },
-    {
-      "id": "tmdb-series-EN-15844",
-      "c": "EN",
-      "cat": "series",
-      "title": "A Kindred Spirit",
-      "plat": "Streaming",
-      "time": "",
-      "score": 83,
-      "releaseDate": "1995-05-15",
-      "status": "popular",
-      "source": "tmdb",
-      "overview": "A Kindred Spirit was a television drama series that was broadcast on TVB Jade in Hong Kong from 15 May 1995 to 13 November 1999. It is one of the longest running drama shows in Hong Kong television history. Its exceptional longevity still amazes people in a city where scripted TV drama programs typically only last around 20 episodes. The total number of episodes is 1,128. Each episode airs a few days in each week.\n\nThe show centres on a family who operates a barbecue pork restaurant in Happy Valley, Hong Kong, and their life.",
-      "poster": "https://image.tmdb.org/t/p/w342/fpOAhBePSowxPsRUUT0ov9tMXwc.jpg"
     },
     {
       "id": "tmdb-movie-GL-1003596",
@@ -4669,18 +4613,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg"
     },
     {
-      "id": "tmdb-movie-GL-1532610",
+      "id": "tmdb-movie-GL-1395627",
       "c": "GL",
       "cat": "movie",
-      "title": "INK",
+      "title": "Vrushakarma",
       "plat": "Al cinema",
       "time": "",
       "score": 100,
-      "releaseDate": "2026-12-11",
+      "releaseDate": "2026-12-04",
       "status": "now_playing",
       "source": "tmdb",
-      "overview": "In 1969, after buying a struggling British tabloid, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
-      "poster": "https://image.tmdb.org/t/p/w342/aZECpoGsveEXtxogaz0GMiyVB6n.jpg"
+      "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
+      "poster": "https://image.tmdb.org/t/p/w342/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg"
     },
     {
       "id": "tmdb-movie-GL-1492198",
@@ -4693,8 +4637,22 @@
       "releaseDate": "2026-12-25",
       "status": "now_playing",
       "source": "tmdb",
-      "overview": "When a brilliant computer scientist makes an historic breakthrough, he partners with tech entrepreneur Sam Altman, which kicks off an AI arms race.",
+      "overview": "When brilliant computer scientist Ilya Sutskever makes an historic breakthrough, he partners with Bay Area tech entrepreneur Sam Altman, which kicks off an AI arms race.",
       "poster": "https://image.tmdb.org/t/p/w342/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg"
+    },
+    {
+      "id": "tmdb-movie-GL-1165369",
+      "c": "GL",
+      "cat": "movie",
+      "title": "De Gaulle: Liberté",
+      "plat": "Al cinema",
+      "time": "",
+      "score": 99,
+      "releaseDate": "2026-12-04",
+      "status": "now_playing",
+      "source": "tmdb",
+      "overview": "While World War II is raging, General De Gaulle seeks to convince the world that the battle for France not lost. Reality seems determined to prove him wrong. Yet, little by little, resistance fighters, rebellious students and determined soldiers rise up. Their faith, audacity and thirst for freedom defy what history seemed to have written in advance.",
+      "poster": "https://image.tmdb.org/t/p/w342/297x0HIqSCp19pN9wlduK9PONRv.jpg"
     },
     {
       "id": "tmdb-movie-GL-1170608",
@@ -4722,7 +4680,7 @@
       "status": "now_playing",
       "source": "tmdb",
       "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
-      "poster": "https://image.tmdb.org/t/p/w342/fXf4b9SjouZN3g3IQB4D6teh8Z8.jpg"
+      "poster": "https://image.tmdb.org/t/p/w342/yebcpkAmZBU2m9JpFUkPwPatgWe.jpg"
     },
     {
       "id": "tmdb-movie-GL-969681",
@@ -4739,34 +4697,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
     },
     {
-      "id": "tmdb-movie-GL-1078446",
-      "c": "GL",
-      "cat": "movie",
-      "title": "Violent Night 2",
-      "plat": "Al cinema",
-      "time": "",
-      "score": 99,
-      "releaseDate": "2026-12-04",
-      "status": "now_playing",
-      "source": "tmdb",
-      "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
-      "poster": "https://image.tmdb.org/t/p/w342/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg"
-    },
-    {
-      "id": "tmdb-movie-GL-1450980",
-      "c": "GL",
-      "cat": "movie",
-      "title": "FING!",
-      "plat": "In uscita",
-      "time": "",
-      "score": 98,
-      "releaseDate": "2027-01-15",
-      "status": "upcoming",
-      "source": "tmdb",
-      "overview": "Myrtle Meek loves a challenge, and nothing captures her imagination like the mysterious Fing. Determined to prove the creature exists, she convinces her parents to help track one down. Their search leads to a rare jungle discovery that soon becomes the most unexpected member of the family. But when the Fing attracts the attention of a scheming wildlife park owner, Myrtle’s curiosity turns into a rescue mission, and she discovers what she is really willing to fight for.",
-      "poster": "https://image.tmdb.org/t/p/w342/4YB91INfnD8Nu7OPDD7f9T0hd7u.jpg"
-    },
-    {
       "id": "tmdb-movie-GL-1381071",
       "c": "GL",
       "cat": "movie",
@@ -4779,6 +4709,20 @@
       "source": "tmdb",
       "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "poster": "https://image.tmdb.org/t/p/w342/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg"
+    },
+    {
+      "id": "tmdb-movie-GL-947493",
+      "c": "GL",
+      "cat": "movie",
+      "title": "Iron Boy",
+      "plat": "In uscita",
+      "time": "",
+      "score": 98,
+      "releaseDate": "2027-01-22",
+      "status": "upcoming",
+      "source": "tmdb",
+      "overview": "11-year-old Christophe tries to live up to his rigid and distant father on the family farm in rural France. But the young boy starts to lean over and collapse without warning — on the tractor, at school, at dinner... A doctor finds the solution: Christophe must wear an iron corset to keep himself upright. Forced to reinvent his life away from the farm, Christophe discovers a new passion for music, meets a new friend, and follows her into his first mischief.",
+      "poster": "https://image.tmdb.org/t/p/w342/ltn7a7pfb7bXTEg1YEwVeAHs9GY.jpg"
     },
     {
       "id": "tmdb-movie-GL-1260649",
@@ -4809,46 +4753,46 @@
       "poster": "https://image.tmdb.org/t/p/w342/aqfeqtqnuCk2zCG7QxVkvm7kf1O.jpg"
     },
     {
-      "id": "tmdb-movie-GL-1029639",
+      "id": "tmdb-movie-GL-1476614",
       "c": "GL",
       "cat": "movie",
-      "title": "Billy Knight",
-      "plat": "In uscita",
-      "time": "",
-      "score": 97,
-      "releaseDate": "2027-01-08",
-      "status": "upcoming",
-      "source": "tmdb",
-      "overview": "After losing his father, Alex discovers a box of unfinished scripts and a handkerchief with the name “Billy Knight” embroidered on it. Consumed with the desire to discover his identity, Alex embarks on a Hollywood adventure to track down this mysterious and reclusive Billy Knight.",
-      "poster": "https://image.tmdb.org/t/p/w342/aiva43A64GM59u2rUYc9HK02NP7.jpg"
-    },
-    {
-      "id": "tmdb-movie-GL-1151265",
-      "c": "GL",
-      "cat": "movie",
-      "title": "Cloud Girl",
-      "plat": "In uscita",
-      "time": "",
-      "score": 97,
-      "releaseDate": "2027-01-08",
-      "status": "upcoming",
-      "source": "tmdb",
-      "overview": "The adventures of a young girl named Providence, who is entrusted with a magic quill that makes everything she writes come true. Faced with this incredible power, she has to choose between living her dreams and saving the world.",
-      "poster": "https://image.tmdb.org/t/p/w342/5cyVbwgVNFzCEfqxQ0ZikyUTCUR.jpg"
-    },
-    {
-      "id": "tmdb-movie-GL-1062722",
-      "c": "GL",
-      "cat": "movie",
-      "title": "Frankenstein",
+      "title": "All of a Sudden",
       "plat": "Al cinema",
       "time": "",
       "score": 97,
-      "releaseDate": "2025-10-17",
+      "releaseDate": "2026-11-25",
       "status": "now_playing",
       "source": "tmdb",
-      "overview": "Dr. Victor Frankenstein, a brilliant but egotistical scientist, brings a creature to life in a monstrous experiment that ultimately leads to the undoing of both the creator and his tragic creation.",
-      "poster": "https://image.tmdb.org/t/p/w342/g4JtvGlQO7DByTI6frUobqvSL3R.jpg"
+      "overview": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
+      "poster": "https://image.tmdb.org/t/p/w342/8G7NkGFbUzsdngfDTYU3tlgKkVp.jpg"
+    },
+    {
+      "id": "tmdb-movie-GL-1804909",
+      "c": "GL",
+      "cat": "movie",
+      "title": "Alone on the Torre",
+      "plat": "In uscita",
+      "time": "",
+      "score": 97,
+      "releaseDate": "2027-01-15",
+      "status": "upcoming",
+      "source": "tmdb",
+      "overview": "Elite alpinist Colin Haley lays everything on the line in a legendary winter solo push on Cerro Torre – one of Patagonia’s most iconic and unforgiving peaks",
+      "poster": "https://image.tmdb.org/t/p/w342/d3RtDRYa5YIpBKvTCSwe1gmZIBm.jpg"
+    },
+    {
+      "id": "tmdb-movie-GL-1450980",
+      "c": "GL",
+      "cat": "movie",
+      "title": "FING!",
+      "plat": "In uscita",
+      "time": "",
+      "score": 97,
+      "releaseDate": "2027-01-15",
+      "status": "upcoming",
+      "source": "tmdb",
+      "overview": "Myrtle Meek loves a challenge, and nothing captures her imagination like the mysterious Fing. Determined to prove the creature exists, she convinces her parents to help track one down. Their search leads to a rare jungle discovery that soon becomes the most unexpected member of the family. But when the Fing attracts the attention of a scheming wildlife park owner, Myrtle’s curiosity turns into a rescue mission, and she discovers what she is really willing to fight for.",
+      "poster": "https://image.tmdb.org/t/p/w342/4YB91INfnD8Nu7OPDD7f9T0hd7u.jpg"
     },
     {
       "id": "tmdb-movie-GL-1145110",
@@ -4907,46 +4851,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
     },
     {
-      "id": "tmdb-movie-GL-1408207",
+      "id": "tmdb-movie-GL-1078446",
       "c": "GL",
       "cat": "movie",
-      "title": "Zero A.D.: The Birth of Christ",
+      "title": "Violent Night 2",
       "plat": "Al cinema",
       "time": "",
       "score": 97,
-      "releaseDate": "2026-12-11",
+      "releaseDate": "2026-12-04",
       "status": "now_playing",
       "source": "tmdb",
-      "overview": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
-      "poster": "https://image.tmdb.org/t/p/w342/dUeEofJFpp04OjRr2hatZGCFrlR.jpg"
-    },
-    {
-      "id": "tmdb-movie-GL-1476614",
-      "c": "GL",
-      "cat": "movie",
-      "title": "All of a Sudden",
-      "plat": "Al cinema",
-      "time": "",
-      "score": 96,
-      "releaseDate": "2026-11-25",
-      "status": "now_playing",
-      "source": "tmdb",
-      "overview": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
-      "poster": "https://image.tmdb.org/t/p/w342/8G7NkGFbUzsdngfDTYU3tlgKkVp.jpg"
-    },
-    {
-      "id": "tmdb-movie-GL-1804909",
-      "c": "GL",
-      "cat": "movie",
-      "title": "Alone on the Torre",
-      "plat": "In uscita",
-      "time": "",
-      "score": 96,
-      "releaseDate": "2027-01-15",
-      "status": "upcoming",
-      "source": "tmdb",
-      "overview": "Elite alpinist Colin Haley lays everything on the line in a legendary winter solo push on Cerro Torre – one of Patagonia’s most iconic and unforgiving peaks",
-      "poster": "https://image.tmdb.org/t/p/w342/d3RtDRYa5YIpBKvTCSwe1gmZIBm.jpg"
+      "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+      "poster": "https://image.tmdb.org/t/p/w342/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg"
     },
     {
       "id": "tmdb-movie-GL-621304",
@@ -4991,6 +4907,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg"
     },
     {
+      "id": "tmdb-movie-GL-1062722",
+      "c": "GL",
+      "cat": "movie",
+      "title": "Frankenstein",
+      "plat": "Al cinema",
+      "time": "",
+      "score": 96,
+      "releaseDate": "2025-10-17",
+      "status": "now_playing",
+      "source": "tmdb",
+      "overview": "Dr. Victor Frankenstein, a brilliant but egotistical scientist, brings a creature to life in a monstrous experiment that ultimately leads to the undoing of both the creator and his tragic creation.",
+      "poster": "https://image.tmdb.org/t/p/w342/g4JtvGlQO7DByTI6frUobqvSL3R.jpg"
+    },
+    {
       "id": "tmdb-movie-GL-671",
       "c": "GL",
       "cat": "movie",
@@ -5003,6 +4933,20 @@
       "source": "tmdb",
       "overview": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame.",
       "poster": "https://image.tmdb.org/t/p/w342/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg"
+    },
+    {
+      "id": "tmdb-movie-GL-1805774",
+      "c": "GL",
+      "cat": "movie",
+      "title": "Hold On, Pain Ends",
+      "plat": "In uscita",
+      "time": "",
+      "score": 96,
+      "releaseDate": "2027-01-15",
+      "status": "upcoming",
+      "source": "tmdb",
+      "overview": "Ben Mayforth redefines adaptive climbing in his intense pursuit of 5.13.",
+      "poster": "https://image.tmdb.org/t/p/w342/4MR4F9fusZ7Yi7V8XFX4bUJvtKh.jpg"
     },
     {
       "id": "tmdb-movie-GL-1623160",
@@ -5061,18 +5005,32 @@
       "poster": "https://image.tmdb.org/t/p/w342/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg"
     },
     {
-      "id": "tmdb-movie-GL-1534221",
+      "id": "tmdb-movie-GL-1029639",
       "c": "GL",
       "cat": "movie",
-      "title": "A Long Winter",
+      "title": "Billy Knight",
       "plat": "In uscita",
       "time": "",
       "score": 95,
-      "releaseDate": "2026-12-04",
+      "releaseDate": "2027-01-08",
       "status": "upcoming",
       "source": "tmdb",
-      "overview": "After his mother disappears during the first blizzard of the season, a young man refuses to give up hope as one long Colorado winter reshapes his relationship with his father and his understanding of the man he is becoming.",
-      "poster": "https://image.tmdb.org/t/p/w342/wj4CICdz6ikL37KzFG3D5MNk4LC.jpg"
+      "overview": "After losing his father, Alex discovers a box of unfinished scripts and a handkerchief with the name “Billy Knight” embroidered on it. Consumed with the desire to discover his identity, Alex embarks on a Hollywood adventure to track down this mysterious and reclusive Billy Knight.",
+      "poster": "https://image.tmdb.org/t/p/w342/aiva43A64GM59u2rUYc9HK02NP7.jpg"
+    },
+    {
+      "id": "tmdb-movie-GL-1151265",
+      "c": "GL",
+      "cat": "movie",
+      "title": "Cloud Girl",
+      "plat": "In uscita",
+      "time": "",
+      "score": 95,
+      "releaseDate": "2027-01-08",
+      "status": "upcoming",
+      "source": "tmdb",
+      "overview": "The adventures of a young girl named Providence, who is entrusted with a magic quill that makes everything she writes come true. Faced with this incredible power, she has to choose between living her dreams and saving the world.",
+      "poster": "https://image.tmdb.org/t/p/w342/5cyVbwgVNFzCEfqxQ0ZikyUTCUR.jpg"
     },
     {
       "id": "tmdb-movie-GL-1248832",
@@ -5115,34 +5073,6 @@
       "source": "tmdb",
       "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
       "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg"
-    },
-    {
-      "id": "tmdb-movie-GL-1313587",
-      "c": "GL",
-      "cat": "movie",
-      "title": "GROTESQQQUE",
-      "plat": "Al cinema",
-      "time": "",
-      "score": 95,
-      "releaseDate": "2026-12-03",
-      "status": "now_playing",
-      "source": "tmdb",
-      "overview": "An alien and a civil servant search for friends, girls clash in a wild battle royal and a vampire roams a dead world in this three-part anime anthology.",
-      "poster": "https://image.tmdb.org/t/p/w342/tLiCExCaevA5t2mXwsW6qUfimVE.jpg"
-    },
-    {
-      "id": "tmdb-movie-GL-1805774",
-      "c": "GL",
-      "cat": "movie",
-      "title": "Hold On, Pain Ends",
-      "plat": "In uscita",
-      "time": "",
-      "score": 95,
-      "releaseDate": "2027-01-15",
-      "status": "upcoming",
-      "source": "tmdb",
-      "overview": "Ben Mayforth redefines adaptive climbing in his intense pursuit of 5.13.",
-      "poster": "https://image.tmdb.org/t/p/w342/4MR4F9fusZ7Yi7V8XFX4bUJvtKh.jpg"
     },
     {
       "id": "tmdb-movie-GL-771",
@@ -5201,6 +5131,34 @@
       "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg"
     },
     {
+      "id": "tmdb-movie-GL-1408207",
+      "c": "GL",
+      "cat": "movie",
+      "title": "Zero A.D.: The Birth of Christ",
+      "plat": "Al cinema",
+      "time": "",
+      "score": 95,
+      "releaseDate": "2026-12-11",
+      "status": "now_playing",
+      "source": "tmdb",
+      "overview": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
+      "poster": "https://image.tmdb.org/t/p/w342/dUeEofJFpp04OjRr2hatZGCFrlR.jpg"
+    },
+    {
+      "id": "tmdb-movie-GL-1713050",
+      "c": "GL",
+      "cat": "movie",
+      "title": "Alias Rukmini",
+      "plat": "Al cinema",
+      "time": "",
+      "score": 94,
+      "releaseDate": "2026-12-04",
+      "status": "now_playing",
+      "source": "tmdb",
+      "overview": "Krishna writes edgy and raunchy books under his wife Rukmini's name as a pseudonym, concealing his identity as the true author behind the provocative novels.",
+      "poster": "https://image.tmdb.org/t/p/w342/eFTRw95lgDGbf5nUvcCUamXhkRI.jpg"
+    },
+    {
       "id": "tmdb-movie-GL-1437981",
       "c": "GL",
       "cat": "movie",
@@ -5215,18 +5173,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/jhBDAdVy7qPglzcBsPDMJXQ9Cls.jpg"
     },
     {
-      "id": "tmdb-movie-GL-1165369",
+      "id": "tmdb-movie-GL-11299",
       "c": "GL",
       "cat": "movie",
-      "title": "De Gaulle: Liberté",
-      "plat": "Al cinema",
+      "title": "Cowboy Bebop: The Movie",
+      "plat": "In uscita",
       "time": "",
       "score": 94,
-      "releaseDate": "2026-12-04",
-      "status": "now_playing",
+      "releaseDate": "2003-04-04",
+      "status": "upcoming",
       "source": "tmdb",
-      "overview": "While World War II is raging, General De Gaulle seeks to convince the world that the battle for France not lost. Reality seems determined to prove him wrong. Yet, little by little, resistance fighters, rebellious students and determined soldiers rise up. Their faith, audacity and thirst for freedom defy what history seemed to have written in advance.",
-      "poster": "https://image.tmdb.org/t/p/w342/297x0HIqSCp19pN9wlduK9PONRv.jpg"
+      "overview": "The year is 2071. Following a terrorist bombing, a deadly virus is released on the populace of Mars and the government has issued the largest bounty in history, for the capture of whoever is behind it. The bounty hunter crew of the spaceship Bebop; Spike, Faye, Jet and Ed, take the case with hopes of cashing in the bounty. However, the mystery surrounding the man responsible, Vincent, goes deeper than they ever imagined, and they aren't the only ones hunting him.",
+      "poster": "https://image.tmdb.org/t/p/w342/34H5bsNc0EPILVr49TfOYXj50qV.jpg"
     },
     {
       "id": "tmdb-movie-GL-1806775",
@@ -5243,32 +5201,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/31KJiIHaaz3eJptHvd9n9eJBQFQ.jpg"
     },
     {
-      "id": "tmdb-movie-GL-1591675",
+      "id": "tmdb-movie-GL-1534221",
       "c": "GL",
       "cat": "movie",
-      "title": "Look Back",
+      "title": "A Long Winter",
       "plat": "In uscita",
-      "time": "",
-      "score": 94,
-      "releaseDate": "2026-12-30",
-      "status": "upcoming",
-      "source": "tmdb",
-      "overview": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
-      "poster": "https://image.tmdb.org/t/p/w342/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg"
-    },
-    {
-      "id": "tmdb-movie-GL-1452168",
-      "c": "GL",
-      "cat": "movie",
-      "title": "Behemoth!",
-      "plat": "Al cinema",
       "time": "",
       "score": 93,
       "releaseDate": "2026-12-04",
-      "status": "now_playing",
+      "status": "upcoming",
       "source": "tmdb",
-      "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
-      "poster": "https://image.tmdb.org/t/p/w342/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg"
+      "overview": "After his mother disappears during the first blizzard of the season, a young man refuses to give up hope as one long Colorado winter reshapes his relationship with his father and his understanding of the man he is becoming.",
+      "poster": "https://image.tmdb.org/t/p/w342/wj4CICdz6ikL37KzFG3D5MNk4LC.jpg"
     },
     {
       "id": "tmdb-movie-GL-1400336",
@@ -5285,18 +5229,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/3WtMvpa21veH78hTvXATpuyA2N.jpg"
     },
     {
-      "id": "tmdb-movie-GL-1091227",
+      "id": "tmdb-movie-GL-1313587",
       "c": "GL",
       "cat": "movie",
-      "title": "Hurricanna",
-      "plat": "In uscita",
+      "title": "GROTESQQQUE",
+      "plat": "Al cinema",
       "time": "",
       "score": 93,
-      "releaseDate": "2027-01-08",
-      "status": "upcoming",
+      "releaseDate": "2026-12-03",
+      "status": "now_playing",
       "source": "tmdb",
-      "overview": "In an attempt to save Anna Nicole Smith's life, her devoted therapist, Khristine embarks on a 36-hour odyssey in which she unknowingly delivers the fatal blow.",
-      "poster": "https://image.tmdb.org/t/p/w342/a2plpf491COUX1j3vei3wkgZmlo.jpg"
+      "overview": "An alien and a civil servant search for friends, girls clash in a wild battle royal and a vampire roams a dead world in this three-part anime anthology.",
+      "poster": "https://image.tmdb.org/t/p/w342/tLiCExCaevA5t2mXwsW6qUfimVE.jpg"
     },
     {
       "id": "tmdb-movie-GL-1316999",
@@ -5309,36 +5253,36 @@
       "releaseDate": "2026-11-27",
       "status": "upcoming",
       "source": "tmdb",
-      "overview": "A young San Francisco artist is forced to return to the conservative small town where her dysfunctional family lives to take care of her mother, having to deal with the cruel reality of her mom's Alzheimer disease and become the daughter they need.",
+      "overview": "When Alzheimer's disease begins to strip away her mother's vibrant personality, a headstrong young woman is forced to return to her oddball family in the conservative small town she recently fled in order to care for her. She quickly realizes she must accept the cruel and warped reality of the disease, and the imperfect beauty of her family, in order to become the daughter they need.",
       "poster": "https://image.tmdb.org/t/p/w342/agQGw5Cux2CYaxI8UHlLbta2bgw.jpg"
     },
     {
-      "id": "tmdb-movie-GL-1473784",
+      "id": "tmdb-movie-GL-1357301",
       "c": "GL",
       "cat": "movie",
-      "title": "Bunker",
+      "title": "A Cool Fish 3",
       "plat": "In uscita",
       "time": "",
       "score": 92,
-      "releaseDate": "2026-12-11",
+      "releaseDate": "2027-01-15",
       "status": "upcoming",
       "source": "tmdb",
-      "overview": "When an architect accepts a morally ambiguous project — building a survivalist bunker for a tech billionaire — his wife of 17 years begins to question their relationship.",
-      "poster": "https://image.tmdb.org/t/p/w342/gPo96q7vKzoCiZlLH4T78FYStk0.jpg"
+      "overview": "In the bustling heart of Lihu, a city where cheap goods spark global empires, a single unpaid debt sets off a chain reaction of quiet catastrophes.",
+      "poster": "https://image.tmdb.org/t/p/w342/y4b0h2WJ3C61pCZ1wt6CdZgivfC.jpg"
     },
     {
-      "id": "tmdb-movie-GL-11299",
+      "id": "tmdb-movie-GL-1452168",
       "c": "GL",
       "cat": "movie",
-      "title": "Cowboy Bebop: The Movie",
-      "plat": "In uscita",
+      "title": "Behemoth!",
+      "plat": "Al cinema",
       "time": "",
       "score": 92,
-      "releaseDate": "2003-04-04",
-      "status": "upcoming",
+      "releaseDate": "2026-12-04",
+      "status": "now_playing",
       "source": "tmdb",
-      "overview": "The year is 2071. Following a terrorist bombing, a deadly virus is released on the populace of Mars and the government has issued the largest bounty in history, for the capture of whoever is behind it. The bounty hunter crew of the spaceship Bebop; Spike, Faye, Jet and Ed, take the case with hopes of cashing in the bounty. However, the mystery surrounding the man responsible, Vincent, goes deeper than they ever imagined, and they aren't the only ones hunting him.",
-      "poster": "https://image.tmdb.org/t/p/w342/34H5bsNc0EPILVr49TfOYXj50qV.jpg"
+      "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+      "poster": "https://image.tmdb.org/t/p/w342/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg"
     },
     {
       "id": "tmdb-movie-GL-1154730",
@@ -5355,20 +5299,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg"
     },
     {
-      "id": "tmdb-series-GL-72974",
-      "c": "GL",
-      "cat": "series",
-      "title": "Downtown no Gaki no Tsukai ya Arahende!!",
-      "plat": "Streaming",
-      "time": "",
-      "score": 99,
-      "releaseDate": "1989-10-03",
-      "status": "popular",
-      "source": "tmdb",
-      "overview": "A Japanese variety show hosted by popular Japanese owarai duo, Downtown, with comedian Hōsei Tsukitei (formerly known as Hōsei Yamasaki) and owarai duo Cocorico co-hosting.",
-      "poster": "https://image.tmdb.org/t/p/w342/59IPwylg1xLeYigjH9bDauN7MCq.jpg"
-    },
-    {
       "id": "tmdb-series-GL-337372",
       "c": "GL",
       "cat": "series",
@@ -5383,6 +5313,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg"
     },
     {
+      "id": "tmdb-series-GL-338938",
+      "c": "GL",
+      "cat": "series",
+      "title": "I Miss You",
+      "plat": "Streaming",
+      "time": "",
+      "score": 98,
+      "releaseDate": "2026-10-22",
+      "status": "on_the_air",
+      "source": "tmdb",
+      "overview": "Reunited long-time friends travel together through extreme landscapes, exploring life and rediscovering true friendship.",
+      "poster": "https://image.tmdb.org/t/p/w342/pH1zpLMuagE8wji4kg3SEJ1RB3.jpg"
+    },
+    {
       "id": "tmdb-series-GL-9537",
       "c": "GL",
       "cat": "series",
@@ -5395,20 +5339,6 @@
       "source": "tmdb",
       "overview": "A light hearted comedy based on the about the daily life of a \"normal\" Japanese family. The Tachibana family consists of a housewife mom, a salary-man dad, and teenager Mikan and Yuzuhiko.",
       "poster": "https://image.tmdb.org/t/p/w342/bQCZvbyTJFWt3majCn37ykJBpIf.jpg"
-    },
-    {
-      "id": "tmdb-series-GL-65733",
-      "c": "GL",
-      "cat": "series",
-      "title": "Doraemon",
-      "plat": "Streaming",
-      "time": "",
-      "score": 97,
-      "releaseDate": "2005-04-22",
-      "status": "on_the_air",
-      "source": "tmdb",
-      "overview": "Robotic cat Doraemon is sent back in time from the 22nd century to protect 10-year-old Noby, a lazy and uncoordinated boy who is destined to have a tragic future. Doraemon can create secret gadgets from a pocket on his stomach, but they usually cause more bad than good because of Noby's propensity to misuse them.",
-      "poster": "https://image.tmdb.org/t/p/w342/9ZN1P32SHviL3SV51qLivxycvcx.jpg"
     },
     {
       "id": "tmdb-series-GL-224377",
@@ -5439,6 +5369,34 @@
       "poster": "https://image.tmdb.org/t/p/w342/tvdmO28R440JQVdThrNPrOl5vBm.jpg"
     },
     {
+      "id": "tmdb-series-GL-33238",
+      "c": "GL",
+      "cat": "series",
+      "title": "Running Man",
+      "plat": "Streaming",
+      "time": "",
+      "score": 97,
+      "releaseDate": "2010-07-11",
+      "status": "on_the_air",
+      "source": "tmdb",
+      "overview": "These days, as variety shows are gradually disappearing, this is one of Korea’s representative variety shows that has been responsible for Sunday evenings for over 10 years. This program features numerous stars and members going around various places, playing games, and completing missions. In particular, among the many fun elements of variety shows, this one focuses solely on laughter.\n\nOpen your eyes! Big fun is coming in!\n\nOpen your mouth! Big laughter is coming in!\n\nOpen your heart! Useful lessons are coming in!",
+      "poster": "https://image.tmdb.org/t/p/w342/2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg"
+    },
+    {
+      "id": "tmdb-series-GL-5920",
+      "c": "GL",
+      "cat": "series",
+      "title": "The Mentalist",
+      "plat": "Streaming",
+      "time": "",
+      "score": 97,
+      "releaseDate": "2008-09-23",
+      "status": "popular",
+      "source": "tmdb",
+      "overview": "Patrick Jane, a former celebrity psychic medium, uses his razor sharp skills of observation and expertise at \"reading\" people to solve serious crimes with the California Bureau of Investigation.",
+      "poster": "https://image.tmdb.org/t/p/w342/k0kMdO52LpC5JWgd0uWEH7gqcCe.jpg"
+    },
+    {
       "id": "tmdb-series-GL-79744",
       "c": "GL",
       "cat": "series",
@@ -5451,6 +5409,20 @@
       "source": "tmdb",
       "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
       "poster": "https://image.tmdb.org/t/p/w342/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg"
+    },
+    {
+      "id": "tmdb-series-GL-65733",
+      "c": "GL",
+      "cat": "series",
+      "title": "Doraemon",
+      "plat": "Streaming",
+      "time": "",
+      "score": 96,
+      "releaseDate": "2005-04-22",
+      "status": "popular",
+      "source": "tmdb",
+      "overview": "Robotic cat Doraemon is sent back in time from the 22nd century to protect 10-year-old Noby, a lazy and uncoordinated boy who is destined to have a tragic future. Doraemon can create secret gadgets from a pocket on his stomach, but they usually cause more bad than good because of Noby's propensity to misuse them.",
+      "poster": "https://image.tmdb.org/t/p/w342/9ZN1P32SHviL3SV51qLivxycvcx.jpg"
     },
     {
       "id": "tmdb-series-GL-1416",
@@ -5509,18 +5481,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/6SltxNQn0MR4PfimSAU07APqgvx.jpg"
     },
     {
-      "id": "tmdb-series-GL-33238",
+      "id": "tmdb-series-GL-286160",
       "c": "GL",
       "cat": "series",
-      "title": "Running Man",
+      "title": "Whispers of Time",
       "plat": "Streaming",
       "time": "",
       "score": 96,
-      "releaseDate": "2010-07-11",
+      "releaseDate": "2026-12-28",
       "status": "on_the_air",
       "source": "tmdb",
-      "overview": "These days, as variety shows are gradually disappearing, this is one of Korea’s representative variety shows that has been responsible for Sunday evenings for over 10 years. This program features numerous stars and members going around various places, playing games, and completing missions. In particular, among the many fun elements of variety shows, this one focuses solely on laughter.\n\nOpen your eyes! Big fun is coming in!\n\nOpen your mouth! Big laughter is coming in!\n\nOpen your heart! Useful lessons are coming in!",
-      "poster": "https://image.tmdb.org/t/p/w342/2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg"
+      "overview": "In 1978 China, a boy struck by a rusted sickle, leaving him mentally impaired, grows up to share a decades-long journey with a compassionate woman, defying hardships and inspiring others to rediscover life’s meaning.",
+      "poster": "https://image.tmdb.org/t/p/w342/sMYSDPQ4WAnXBA0lGMAGFGmwLQ.jpg"
     },
     {
       "id": "tmdb-series-GL-40663",
@@ -5535,20 +5507,6 @@
       "source": "tmdb",
       "overview": "Detective Ukyo Sugishita confronts crime on the basis of his own convictions. He has a partner that works for him in the Special Task Unit. For the first 7 seasons, Ukyo’s first partner is Kaoru Kameyama. He is a good-natured, hot-tempered, straightforward and somewhat scattered detective. Beginning in Season 8, Takeru Kanbe replaces Kameyama. Contrary to his predecessor, Takeru is a lanky, cool, conceited and confident detective. From Season 11 to Season 13, Ukyo’s partner is a young detective Toru Kai. Toru is a son of Deputy Director-General of The National Police Agency. But he became a detective by his own effort. And starting with Season 14, Ukyo’s current partner is Wataru Kaburagi, an elite bureaucrat who came to the Metropolitan Police Department on temporary assignment. As the first partner without any career of a police officer, he will face challenging cases together with Ukyo.",
       "poster": "https://image.tmdb.org/t/p/w342/8u8rCCeuBufMQ1VlGX0lruhDaPR.jpg"
-    },
-    {
-      "id": "tmdb-series-GL-78648",
-      "c": "GL",
-      "cat": "series",
-      "title": "Amazing Saturday",
-      "plat": "Streaming",
-      "time": "",
-      "score": 95,
-      "releaseDate": "2018-04-07",
-      "status": "on_the_air",
-      "source": "tmdb",
-      "overview": "A group of hungry celebrities listen to poppin’ tunes, from recent hits to all-time-favorites, to correctly dictate a part of the lyrics.\n\nThe songs may sound familiar, but the part they must dictate are unclear to the naked ear, as the lyrics are slurred, muffled by strong beats, etc.\n\nIf they get the lyrics right, they get to share exquisite regional dishes. But if they get them wrong, a professional eater gobbles it up instead.",
-      "poster": "https://image.tmdb.org/t/p/w342/nEwybsfZBSPjcZamPpKDTaTI5g.jpg"
     },
     {
       "id": "tmdb-series-GL-57775",
@@ -5579,18 +5537,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/zg19Paur3lVVSh8J4LJVO1wgBIg.jpg"
     },
     {
-      "id": "tmdb-series-GL-57911",
+      "id": "tmdb-series-GL-1434",
       "c": "GL",
       "cat": "series",
-      "title": "Doraemon",
+      "title": "Family Guy",
       "plat": "Streaming",
       "time": "",
       "score": 95,
-      "releaseDate": "1979-04-02",
+      "releaseDate": "1999-01-31",
       "status": "popular",
       "source": "tmdb",
-      "overview": "Doraemon is an anime TV series created by Fujiko F. Fujio and based on the manga series of the same name. This anime is the much more successful successor of the 1973 anime.",
-      "poster": "https://image.tmdb.org/t/p/w342/bHMqPDsW7Lb71CVHXq4PuEvQ4NY.jpg"
+      "overview": "Sick, twisted, politically incorrect and Freakin' Sweet animated series featuring the adventures of the dysfunctional Griffin family. Bumbling Peter and long-suffering Lois have three kids. Stewie (a brilliant but sadistic baby bent on killing his mother and taking over the world), Meg (the oldest, and is the most unpopular girl in town) and Chris (the middle kid, he's not very bright but has a passion for movies). The final member of the family is Brian - a talking dog and much more than a pet, he keeps Stewie in check whilst sipping Martinis and sorting through his own life issues.",
+      "poster": "https://image.tmdb.org/t/p/w342/3PFsEuAiyLkWsP4GG6dIV37Q6gu.jpg"
     },
     {
       "id": "tmdb-series-GL-67384",
@@ -5649,6 +5607,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/fgeWRIiigNHLxy3qEzM0HqNcFHT.jpg"
     },
     {
+      "id": "tmdb-series-GL-130853",
+      "c": "GL",
+      "cat": "series",
+      "title": "Bad Monkey",
+      "plat": "Streaming",
+      "time": "",
+      "score": 94,
+      "releaseDate": "2024-08-13",
+      "status": "on_the_air",
+      "source": "tmdb",
+      "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+      "poster": "https://image.tmdb.org/t/p/w342/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg"
+    },
+    {
       "id": "tmdb-series-GL-65282",
       "c": "GL",
       "cat": "series",
@@ -5661,20 +5633,6 @@
       "source": "tmdb",
       "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
       "poster": "https://image.tmdb.org/t/p/w342/1hqGagr94soBq70Lq7tPHvNmmxy.jpg"
-    },
-    {
-      "id": "tmdb-series-GL-91121",
-      "c": "GL",
-      "cat": "series",
-      "title": "How Do You Play?",
-      "plat": "Streaming",
-      "time": "",
-      "score": 94,
-      "releaseDate": "2019-07-27",
-      "status": "on_the_air",
-      "source": "tmdb",
-      "overview": "Yoo Jae-suk reunites the producing team of Infinite Challenge and presents you How Do You Play? The Indefinitely expanding YOONIVERSE, based on Yoo's blood, sweat, and tears, will entertain viewers at home. Let's follow Yoo and his friends' new projects every week.",
-      "poster": "https://image.tmdb.org/t/p/w342/dJd8LFodX9831AeRD3CzWklYcS5.jpg"
     },
     {
       "id": "tmdb-series-GL-70672",
@@ -5719,34 +5677,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/ovOdOiGr0xHxB8rCwLSXAchCrta.jpg"
     },
     {
-      "id": "tmdb-series-GL-65270",
-      "c": "GL",
-      "cat": "series",
-      "title": "Radio Star",
-      "plat": "Streaming",
-      "time": "",
-      "score": 93,
-      "releaseDate": "2007-05-30",
-      "status": "on_the_air",
-      "source": "tmdb",
-      "overview": "“Radio Star” is a South Korean music talk show where the guests and hosts talk openly and intimately about their lives, their pasts and their work. It is part of Munhwa Broadcasting Corporation's \"Golden Fishery\" programming block.",
-      "poster": "https://image.tmdb.org/t/p/w342/uRUZDsvUfIP3JUEgOC8ReBlQQUU.jpg"
-    },
-    {
-      "id": "tmdb-series-GL-4656",
-      "c": "GL",
-      "cat": "series",
-      "title": "Raw",
-      "plat": "Streaming",
-      "time": "",
-      "score": 93,
-      "releaseDate": "1993-01-11",
-      "status": "on_the_air",
-      "source": "tmdb",
-      "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
-      "poster": "https://image.tmdb.org/t/p/w342/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg"
-    },
-    {
       "id": "tmdb-series-GL-154770",
       "c": "GL",
       "cat": "series",
@@ -5761,18 +5691,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/wsTjWy6NE2s3h0neChr0D92ddwI.jpg"
     },
     {
-      "id": "tmdb-series-GL-91759",
+      "id": "tmdb-series-GL-65270",
       "c": "GL",
       "cat": "series",
-      "title": "Come Home Love: Lo and Behold",
+      "title": "Radio Star",
       "plat": "Streaming",
       "time": "",
-      "score": 91,
-      "releaseDate": "2017-02-20",
-      "status": "popular",
+      "score": 92,
+      "releaseDate": "2007-05-30",
+      "status": "on_the_air",
       "source": "tmdb",
-      "overview": "Hung Sue Gan starting from the bottom, established his own logistics company, which is now running smoothly. His only concern now are his three daughters. His eldest daughter has immigrated overseas. His second daughter Hung Yeuk Shui has reached the marriageable age, but has no hopes for marriage anytime soon. She is constantly bickering with her younger sister Hung Sum Yue, who is an honour student, over trivial matters, causing their father to not know whether to laugh or cry. Hung Sue Yan, Hung Sue Gan's brother, moves in with the family, temporarily ending his life as a nomadic photographer. He joins Hung Yeuk Shui's company and encounters Ko Pak Fei, the director of an online shop. The two appear to be former lovers, making for lots of laughter. Since Hung Sue Yan moved in, a series of strange events have occurred in the family. Upon investigation, the source is traced to Lung Ging Fung, a promising young man who is the son of department store mogul Lung Gam Wai.",
-      "poster": "https://image.tmdb.org/t/p/w342/lgD4j9gUGmMckZpWWRJjorWqGVT.jpg"
+      "overview": "“Radio Star” is a South Korean music talk show where the guests and hosts talk openly and intimately about their lives, their pasts and their work. It is part of Munhwa Broadcasting Corporation's \"Golden Fishery\" programming block.",
+      "poster": "https://image.tmdb.org/t/p/w342/uRUZDsvUfIP3JUEgOC8ReBlQQUU.jpg"
     },
     {
       "id": "tmdb-series-GL-18495",
@@ -5789,6 +5719,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/elXJzhz1dM0lO7fK2BfO2pVtC7l.jpg"
     },
     {
+      "id": "tmdb-series-GL-11890",
+      "c": "GL",
+      "cat": "series",
+      "title": "Goede Tijden, Slechte Tijden",
+      "plat": "Streaming",
+      "time": "",
+      "score": 90,
+      "releaseDate": "1990-10-01",
+      "status": "on_the_air",
+      "source": "tmdb",
+      "overview": "Goede tijden, slechte tijden, also known as GTST, is the longest-running Dutch soap opera,  revolving around the lives of the families Alberts, Sanders, De Jong, Van Houten and Bouwhuis. It all takes place in the fictional town of Meerdijk.",
+      "poster": "https://image.tmdb.org/t/p/w342/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg"
+    },
+    {
       "id": "tmdb-series-GL-22980",
       "c": "GL",
       "cat": "series",
@@ -5801,20 +5745,6 @@
       "source": "tmdb",
       "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
       "poster": "https://image.tmdb.org/t/p/w342/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg"
-    },
-    {
-      "id": "tmdb-series-GL-15844",
-      "c": "GL",
-      "cat": "series",
-      "title": "A Kindred Spirit",
-      "plat": "Streaming",
-      "time": "",
-      "score": 83,
-      "releaseDate": "1995-05-15",
-      "status": "popular",
-      "source": "tmdb",
-      "overview": "A Kindred Spirit was a television drama series that was broadcast on TVB Jade in Hong Kong from 15 May 1995 to 13 November 1999. It is one of the longest running drama shows in Hong Kong television history. Its exceptional longevity still amazes people in a city where scripted TV drama programs typically only last around 20 episodes. The total number of episodes is 1,128. Each episode airs a few days in each week.\n\nThe show centres on a family who operates a barbecue pork restaurant in Happy Valley, Hong Kong, and their life.",
-      "poster": "https://image.tmdb.org/t/p/w342/fpOAhBePSowxPsRUUT0ov9tMXwc.jpg"
     },
     {
       "cat": "game",
